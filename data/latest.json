@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T05:42:16.138024Z",
+  "generated_at": "2026-12-26T05:37:38.279661Z",
   "timezone": "Asia/Singapore",
   "title": "World Signal / 全球渠道热搜",
   "summary": {
     "channels_total": 9,
     "channels_active": 8,
-    "signals_total": 141,
-    "cross_channel_topics": 4
+    "signals_total": 142,
+    "cross_channel_topics": 2
   },
   "health": [
     {
@@ -30,11 +30,11 @@
       "mark": "TT",
       "official": true,
       "source_url": "https://ads.tiktok.com/business/creativecenter/hashtag/statistics/pc/en",
-      "status": "stale",
-      "mode": "cached",
-      "item_count": 1,
-      "note": "本次采集失败，沿用上次成功数据",
-      "error": "RuntimeError: Failed after 2 attempts: HTTP Error 401: Unauthorized"
+      "status": "ok",
+      "mode": "official_via_fetch_proxy",
+      "item_count": 2,
+      "note": "TikTok Creative Center 7 日热门标签；未登录页面只公开榜首样本",
+      "error": ""
     },
     {
       "code": "x",
@@ -131,206 +131,265 @@
   "channel_items": {
     "google": [
       {
-        "title": "nike",
-        "canonical": "nike",
+        "title": "warriors vs nuggets",
+        "canonical": "warriors vs nuggets",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 1,
-        "metric_text": "200+",
-        "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=GB&q=nike",
+        "metric_text": "2000+",
+        "metric": 2000,
+        "published_at": "2026-12-26T03:40:00Z",
+        "age_hours": 1.96,
+        "source_url": "https://trends.google.com/trends/explore?geo=ID&q=warriors+vs+nuggets",
         "region": "GB",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREi5lGiSX0W0qbgTpbYaMfZpginAxgkRdZe_ZUtSlWlRlMSDFU73Sx1bEZZ9g",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVFtaXQmvM3BvMe1z6mFvl893dqfWUbkhhMSOU0WjNiR9TF-psq8qKlmGv-l0",
         "regions": [
           "GB",
-          "DE"
+          "ID",
+          "NG"
         ],
-        "region_count": 2,
-        "local_score": 87.3
+        "region_count": 3,
+        "local_score": 100.0
       },
       {
-        "title": "florence pugh",
-        "canonical": "florence pugh",
+        "title": "stephen curry",
+        "canonical": "stephen curry",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 2,
-        "metric_text": "2000+",
-        "metric": 2000,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=US&q=florence+pugh",
-        "region": "US",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS_zTCWGktPa0sxoVDpQG1hRXyKq21YU_zxlBDIVrl9D5nr6SHgWp2kXzQ_74",
+        "metric_text": "500+",
+        "metric": 500,
+        "published_at": "2026-12-26T04:30:00Z",
+        "age_hours": 1.13,
+        "source_url": "https://trends.google.com/trends/explore?geo=MX&q=stephen+curry",
+        "region": "MX",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-IxisM5NspR5pBh98yBV83FJvDBxbP2Yavq_andr31SgOmpbhgSvEg1yVOzQ",
         "regions": [
-          "US"
+          "MX",
+          "BR"
         ],
-        "region_count": 1,
-        "local_score": 85.9
+        "region_count": 2,
+        "local_score": 89.1
       },
       {
-        "title": "கொடைக்கானல்",
-        "canonical": "கொடைக்கானல்",
+        "title": "किंग मूवी कलेक्शन",
+        "canonical": "किंग मूवी कलेक्शन",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 3,
-        "metric_text": "200+",
-        "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%B2%E0%AF%8D",
+        "metric_text": "2000+",
+        "metric": 2000,
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97+%E0%A4%AE%E0%A5%82%E0%A4%B5%E0%A5%80+%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A4%A8",
         "region": "IN",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzmkyClSmg84w01DudnYV8e0m6en84qtllwZ79oYjdJgkPOPI7t3dfxw9Ktlc",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMYXotOOpBtsoehrSudFbD2PB2IUoGxvFpmIMkDCOROie1QVj13EPP-ZjJIQY",
         "regions": [
           "IN"
         ],
         "region_count": 1,
-        "local_score": 76.8
+        "local_score": 86.2
       },
       {
-        "title": "安部敏樹",
-        "canonical": "安部敏樹",
+        "title": "bali united vs persebaya",
+        "canonical": "bali united vs persebaya",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 4,
         "metric_text": "200+",
         "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%AE%89%E9%83%A8%E6%95%8F%E6%A8%B9",
-        "region": "JP",
-        "image": "",
+        "published_at": "2026-12-26T05:10:00Z",
+        "age_hours": 0.46,
+        "source_url": "https://trends.google.com/trends/explore?geo=ID&q=bali+united+vs+persebaya",
+        "region": "ID",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA4bFdiGpCMm8KLUXz-mdUVu2PMlCW76DKo-GEz2D7r4tdc3JE8H7hTOqPws8",
         "regions": [
-          "JP"
+          "ID"
         ],
         "region_count": 1,
-        "local_score": 73.3
+        "local_score": 75.9
       },
       {
-        "title": "190",
-        "canonical": "190",
+        "title": "vergiftung",
+        "canonical": "vergiftung",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 5,
         "metric_text": "200+",
         "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=BR&q=190",
-        "region": "BR",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCjvXgR9x3fA6IPjkw4jVCGU9iom9Wtybhc4zJm5UPy_CcnuB0VIMCa-7cBBY",
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=DE&q=vergiftung",
+        "region": "DE",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNOgj3XnRPBxU8nHzMHq_OwwHgdLGtvITkZnLuE2owLNluQav4E8ww5aS76II",
         "regions": [
-          "BR"
+          "DE"
         ],
         "region_count": 1,
-        "local_score": 69.7
+        "local_score": 72.4
       },
       {
-        "title": "eagles",
-        "canonical": "eagles",
+        "title": "charles bassey",
+        "canonical": "charles bassey",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 6,
-        "metric_text": "100+",
-        "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=GB&q=eagles",
-        "region": "GB",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSujYY1B25_DOStlycP9eNc-wABqxHyxga0JyMIw9huvuPImum213ZbC_Ps2Mo",
+        "metric_text": "200+",
+        "metric": 200,
+        "published_at": "2026-12-26T05:10:00Z",
+        "age_hours": 0.46,
+        "source_url": "https://trends.google.com/trends/explore?geo=US&q=charles+bassey",
+        "region": "US",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUOx_d23B0ZsEyOxftGDLc4QHT-ZPQ6Id86JFjk_TPQhGANwipc-IfFgpEayE",
         "regions": [
-          "GB"
+          "US"
         ],
         "region_count": 1,
-        "local_score": 64.5
+        "local_score": 68.8
       },
       {
-        "title": "2030",
-        "canonical": "2030",
+        "title": "world news",
+        "canonical": "world news",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 7,
         "metric_text": "100+",
         "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=ID&q=2030",
-        "region": "ID",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnsWIliSNIRWbj9q2qGGbqrT9x0UMwLN-F9bMEMMMXjRoJG9PryYQLfsxLc6U",
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=GB&q=world+news",
+        "region": "GB",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqQuPQy16Gq4enFCkjDhLjb2GqcIPvDOmjo0nOXprFxP2XGiG_Chim33VUM4I",
         "regions": [
-          "ID"
+          "GB"
         ],
         "region_count": 1,
-        "local_score": 60.9
+        "local_score": 63.2
       },
       {
-        "title": "corrupción",
-        "canonical": "corrupción",
+        "title": "hoy no circula 26 de diciembre 2026",
+        "canonical": "hoy no circula 26 de diciembre 2026",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 8,
         "metric_text": "100+",
         "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=MX&q=corrupci%C3%B3n",
+        "published_at": "2026-12-26T05:30:00Z",
+        "age_hours": 0.13,
+        "source_url": "https://trends.google.com/trends/explore?geo=MX&q=hoy+no+circula+26+de+diciembre+2026",
         "region": "MX",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSysu1IPkZt026mhwozy9UlVAWwZmyDORSA5lVkGa5P_r0MvHRAQhs00TZ8554",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLg6LF70Wc86JRmUv7m0UJJ0AkR7cQuQbaJPrDO6-323OGcF64g2ebPB7OAx8",
         "regions": [
           "MX"
         ],
         "region_count": 1,
-        "local_score": 57.3
+        "local_score": 59.6
       },
       {
-        "title": "газ",
-        "canonical": "газ",
+        "title": "京成 線 脱線",
+        "canonical": "京成 線 脱線",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 9,
         "metric_text": "100+",
         "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=DE&q=%D0%B3%D0%B0%D0%B7",
-        "region": "DE",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbUejv8K84WtOUK_egCQgHfPcS5Z8li2RQtt-f9sCU9R_vjQPcQHDh5Sv1F90",
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BA%AC%E6%88%90+%E7%B7%9A+%E8%84%B1%E7%B7%9A",
+        "region": "JP",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSJqC2BKANlvU6cIBhQ2XYmF3FG5MgRVJT6eBTwKaQU28ANGa_80sPB_2k4o8",
         "regions": [
-          "DE"
+          "JP"
         ],
         "region_count": 1,
-        "local_score": 53.7
+        "local_score": 56.1
       },
       {
-        "title": "google",
-        "canonical": "google",
+        "title": "what",
+        "canonical": "what",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 10,
         "metric_text": "100+",
         "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=NG&q=google",
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=NG&q=what",
         "region": "NG",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy3hEzxC_zcVH8fcGl2NOeJ3WlN_BibR737yeoYbV_2Ou2HDVzUO4I24haGjs",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw-VBYEERKHS7ut7ZT7s9TykpnHeelkQVFjRp7MUx0bGwtfsToclrobIleqao",
         "regions": [
           "NG"
         ],
         "region_count": 1,
-        "local_score": 50.1
+        "local_score": 52.5
+      },
+      {
+        "title": "anya taylor-joy",
+        "canonical": "anya taylorjoy",
+        "channel_code": "google",
+        "channel_name": "Google",
+        "rank": 11,
+        "metric_text": "2000+",
+        "metric": 2000,
+        "published_at": "2026-12-26T05:00:00Z",
+        "age_hours": 0.63,
+        "source_url": "https://trends.google.com/trends/explore?geo=US&q=anya+taylor-joy",
+        "region": "US",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRObNU5iNZEKqsip7eZrdJEOeO6zOdkIyKaYaxfaTDfpbUJ5nHoNdd7_Rs1-MM",
+        "regions": [
+          "US"
+        ],
+        "region_count": 1,
+        "local_score": 57.5
+      },
+      {
+        "title": "श्रीनगर",
+        "canonical": "श्रीनगर",
+        "channel_code": "google",
+        "channel_name": "Google",
+        "rank": 12,
+        "metric_text": "2000+",
+        "metric": 2000,
+        "published_at": "2026-12-26T05:10:00Z",
+        "age_hours": 0.46,
+        "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8%E0%A4%97%E0%A4%B0",
+        "region": "IN",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGex7zhrg_BnaFb_0R6vSzo_MRQKRZAV2AZ2f2zzL_TJQXIIrirUVWlSSJPs4",
+        "regions": [
+          "IN"
+        ],
+        "region_count": 1,
+        "local_score": 54.0
+      },
+      {
+        "title": "golden state warriors",
+        "canonical": "golden state warriors",
+        "channel_code": "google",
+        "channel_name": "Google",
+        "rank": 13,
+        "metric_text": "1000+",
+        "metric": 1000,
+        "published_at": "2026-12-26T04:10:00Z",
+        "age_hours": 1.46,
+        "source_url": "https://trends.google.com/trends/explore?geo=BR&q=golden+state+warriors",
+        "region": "BR",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbcbvsPPjaKzCsY1eayvqXxLXqr0ePMZ1p772cvMHZHouHUTPJM3VOQdQdNU",
+        "regions": [
+          "BR"
+        ],
+        "region_count": 1,
+        "local_score": 48.4
       },
       {
         "title": "stock market today",
         "canonical": "stock market today",
         "channel_code": "google",
         "channel_name": "Google",
-        "rank": 11,
+        "rank": 14,
         "metric_text": "500+",
         "metric": 500,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
+        "published_at": "2026-12-26T04:20:00Z",
+        "age_hours": 1.29,
         "source_url": "https://trends.google.com/trends/explore?geo=GB&q=stock+market+today",
         "region": "GB",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9JIRpYeQu5P6FGRvEgJJ4_ucSuX3H8VgXBKw5JSO5etVR8lRcMIjpyrB3uw",
@@ -338,455 +397,412 @@
           "GB"
         ],
         "region_count": 1,
-        "local_score": 50.4
+        "local_score": 42.8
       },
       {
-        "title": "neuer kevin -- allein zu haus film",
-        "canonical": "neuer kevin allein zu haus film",
-        "channel_code": "google",
-        "channel_name": "Google",
-        "rank": 12,
-        "metric_text": "500+",
-        "metric": 500,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=DE&q=neuer+kevin+--+allein+zu+haus+film",
-        "region": "DE",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcIZRha19p2Aw8PtbNAyIUdemfmc8FtcJ4uEQYtVoKGjLpeMOChQ0sCYsxq98",
-        "regions": [
-          "DE"
-        ],
-        "region_count": 1,
-        "local_score": 46.8
-      },
-      {
-        "title": "expelled mahamid arabs arrival nigeria",
-        "canonical": "expelled mahamid arabs arrival nigeria",
-        "channel_code": "google",
-        "channel_name": "Google",
-        "rank": 13,
-        "metric_text": "500+",
-        "metric": 500,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=NG&q=expelled+mahamid+arabs+arrival+nigeria",
-        "region": "NG",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfFVDBIE8wCybzcMQ7sspigrbQJgW1EeyxC7yYQi8-hFiIIO24nImrAQ2RFZY",
-        "regions": [
-          "NG"
-        ],
-        "region_count": 1,
-        "local_score": 43.2
-      },
-      {
-        "title": "gabriel iglesias",
-        "canonical": "gabriel iglesias",
-        "channel_code": "google",
-        "channel_name": "Google",
-        "rank": 14,
-        "metric_text": "200+",
-        "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=US&q=gabriel+iglesias",
-        "region": "US",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEZZkN_B1zEY9DxE08-adPWUO69g-0y3l6i5KFZeeD3L_TqP5HvR8xyyQR2jY",
-        "regions": [
-          "US"
-        ],
-        "region_count": 1,
-        "local_score": 37.5
-      },
-      {
-        "title": "sbs gayo daejeon 2026 lineup day 2",
-        "canonical": "sbs gayo daejeon 2026 lineup day 2",
+        "title": "investor",
+        "canonical": "investor",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 15,
-        "metric_text": "200+",
-        "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=ID&q=sbs+gayo+daejeon+2026+lineup+day+2",
+        "metric_text": "500+",
+        "metric": 500,
+        "published_at": "2026-12-26T05:00:00Z",
+        "age_hours": 0.63,
+        "source_url": "https://trends.google.com/trends/explore?geo=ID&q=investor",
         "region": "ID",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ645Tu3b_Ukr93LR9K3pSeEVSOJn7smOX6fSi6Cl5oRkS5T3qqnlNWTaenxok",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmUJdPbYFL-_yDuBcgSaslNU84Yz2fLriPI6v3R9WhX7oZ5BgR5CKzm7yIxI",
         "regions": [
           "ID"
         ],
         "region_count": 1,
-        "local_score": 33.9
+        "local_score": 39.2
       },
       {
-        "title": "नेटफ्लिक्स",
-        "canonical": "नेटफ्लिक्स",
+        "title": "grand theft auto",
+        "canonical": "grand theft auto",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 16,
-        "metric_text": "200+",
-        "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8",
-        "region": "IN",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXDVtk12JKyE1Ogy3RFFNK6kXnj8Ul-w2iNKT8hJQBAxkkrnxuzU_rMmwuKDk",
+        "metric_text": "100+",
+        "metric": 100,
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=DE&q=grand+theft+auto",
+        "region": "DE",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSr0Uk_8nRETqASwzgTGoh6ZyWOlahrPuB-2WUuBNBnBadt9pA2f3NV0zlErBM",
         "regions": [
-          "IN"
+          "DE"
         ],
         "region_count": 1,
-        "local_score": 30.3
+        "local_score": 31.0
       },
       {
-        "title": "北浜琉星",
-        "canonical": "北浜琉星",
+        "title": "aston villa vs leeds",
+        "canonical": "aston villa vs leeds",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 17,
-        "metric_text": "200+",
-        "metric": 200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%8C%97%E6%B5%9C%E7%90%89%E6%98%9F",
-        "region": "JP",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSX8vXOYp4mp3PWhM0SK_jvVVdSsfZ3hgILRBKPlPef82q94VygYykGmeO9-P4",
+        "metric_text": "100+",
+        "metric": 100,
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=MX&q=aston+villa+vs+leeds",
+        "region": "MX",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wq_JlgrTPheeFlSyW4kErjT0lwSgkJ1_br7d5z-p8nx8Oj3EByGkl9gMnsA",
         "regions": [
-          "JP"
+          "MX"
         ],
         "region_count": 1,
-        "local_score": 26.7
+        "local_score": 27.4
       },
       {
-        "title": "zac efron",
-        "canonical": "zac efron",
+        "title": "千葉県警察",
+        "canonical": "千葉県警察",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 18,
         "metric_text": "100+",
         "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=MX&q=zac+efron",
-        "region": "MX",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkWd8lJjLqLoHpbKt7vyOEIHdMQZzrAh2kefhz7FINp-1NwyF7b3RTUx_NDp4",
+        "published_at": "2026-12-26T05:20:00Z",
+        "age_hours": 0.29,
+        "source_url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%8D%83%E8%91%89%E7%9C%8C%E8%AD%A6%E5%AF%9F",
+        "region": "JP",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCOFYHIMEnINPMdJgNQ0vLBmqMqPtr0PUhqNZv1u4zRPEnvlXyiKX7encS8J8",
         "regions": [
-          "MX"
+          "JP"
         ],
         "region_count": 1,
-        "local_score": 21.5
+        "local_score": 23.8
       },
       {
-        "title": "argentina",
-        "canonical": "argentina",
+        "title": "round",
+        "canonical": "round",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 19,
         "metric_text": "100+",
         "metric": 100,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=BR&q=argentina",
-        "region": "BR",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyFHXtAe25JXYMhP4u-A6PpYocz6M6LIEOFqCDCP5EY7IAAM5LjaDfME9om4M",
+        "published_at": "2026-12-26T05:00:00Z",
+        "age_hours": 0.63,
+        "source_url": "https://trends.google.com/trends/explore?geo=NG&q=round",
+        "region": "NG",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcvHEPbYspLZ06rLym7wErT3tM2KhXOY25kcBoffjV3WC9Qx8RerXTDP572mc",
         "regions": [
-          "BR"
+          "NG"
         ],
         "region_count": 1,
-        "local_score": 17.9
+        "local_score": 20.3
       },
       {
-        "title": "マイナポータル",
-        "canonical": "マイナポータル",
+        "title": "ऐश्वर्या राय बच्चन",
+        "canonical": "ऐश्वर्या राय बच्चन",
         "channel_code": "google",
         "channel_name": "Google",
         "rank": 20,
-        "metric_text": "10000+",
-        "metric": 10000,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%AB",
-        "region": "JP",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVVMXt-j4GGVrOhGqrYa_Vgs0FjGS7dYiyoOYCZqriN3_9g_zqT-88Nebbpp8",
+        "metric_text": "1000+",
+        "metric": 1000,
+        "published_at": "2026-12-26T05:00:00Z",
+        "age_hours": 0.63,
+        "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%A4%90%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE+%E0%A4%B0%E0%A4%BE%E0%A4%AF+%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%A8",
+        "region": "IN",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWsHT-9K4CkpU__JI3CHGxF-o7fwPCgi6zp26e0YMXRusf2bjuF4XZqk1UJPA",
         "regions": [
-          "JP"
+          "IN"
         ],
         "region_count": 1,
-        "local_score": 25.3
+        "local_score": 23.3
       }
     ],
     "tiktok": [
       {
-        "title": "#wintersolstice",
-        "canonical": "wintersolstice",
+        "title": "#christmaseve",
+        "canonical": "christmaseve",
         "channel_code": "tiktok",
         "channel_name": "TikTok",
         "rank": 1,
-        "metric_text": "18.4K posts · 26.6M views",
-        "metric": 26600000,
-        "published_at": "2026-12-24T05:51:01.558268Z",
+        "metric_text": "129.6K posts · 181.3M views",
+        "metric": 181300000,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.tiktok.com/tag/wintersolstice",
+        "source_url": "https://www.tiktok.com/tag/christmaseve",
         "category": "News & Entertainment",
         "local_score": 93.3
+      },
+      {
+        "title": "#clinteastwood",
+        "canonical": "clinteastwood",
+        "channel_code": "tiktok",
+        "channel_name": "TikTok",
+        "rank": 2,
+        "metric_text": "16.6K posts · 83.4M views",
+        "metric": 83400000,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://www.tiktok.com/tag/clinteastwood",
+        "category": "News & Entertainment",
+        "local_score": 24.4
       }
     ],
     "x": [
       {
-        "title": "Christmas",
-        "canonical": "christmas",
+        "title": "#年末は正月はそうだ引き放題",
+        "canonical": "年末は正月はそうだ引き放題",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 1,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Christmas",
+        "source_url": "https://twitter.com/search?q=%23%E5%B9%B4%E6%9C%AB%E3%81%AF%E6%AD%A3%E6%9C%88%E3%81%AF%E3%81%9D%E3%81%86%E3%81%A0%E5%BC%95%E3%81%8D%E6%94%BE%E9%A1%8C",
         "local_score": 93.3
       },
       {
-        "title": "Texans",
-        "canonical": "texans",
+        "title": "#学マス",
+        "canonical": "学マス",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 2,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Texans",
+        "source_url": "https://twitter.com/search?q=%23%E5%AD%A6%E3%83%9E%E3%82%B9",
         "local_score": 88.6
       },
       {
-        "title": "noel",
-        "canonical": "noel",
+        "title": "#CDJ2627",
+        "canonical": "cdj2627",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 3,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=noel",
+        "source_url": "https://twitter.com/search?q=%23CDJ2627",
         "local_score": 83.9
       },
       {
-        "title": "#AtalBihariVajpayee",
-        "canonical": "atalbiharivajpayee",
+        "title": "Seahawks",
+        "canonical": "seahawks",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 4,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%23AtalBihariVajpayee",
+        "source_url": "https://twitter.com/search?q=Seahawks",
         "local_score": 79.1
       },
       {
-        "title": "#ユニクロ年末祭",
-        "canonical": "ユニクロ年末祭",
+        "title": "वीर बाल",
+        "canonical": "वीर बाल",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 5,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%23%E3%83%A6%E3%83%8B%E3%82%AF%E3%83%AD%E5%B9%B4%E6%9C%AB%E7%A5%AD",
+        "source_url": "https://twitter.com/search?q=%E0%A4%B5%E0%A5%80%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%B2",
         "local_score": 74.4
       },
       {
-        "title": "#BibleFactsBySantRampalJi",
-        "canonical": "biblefactsbysantrampalji",
+        "title": "MR FANBOY CONCERT AT IMPACT",
+        "canonical": "mr fanboy concert at impact",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 6,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%23BibleFactsBySantRampalJi",
+        "source_url": "https://twitter.com/search?q=MR%20FANBOY%20CONCERT%20AT%20IMPACT",
         "local_score": 69.6
       },
       {
-        "title": "अटल बिहारी वाजपेयी",
-        "canonical": "अटल बिहारी वाजपेयी",
+        "title": "McDuffie",
+        "canonical": "mcduffie",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 7,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E0%A4%85%E0%A4%9F%E0%A4%B2%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A5%87%E0%A4%AF%E0%A5%80",
+        "source_url": "https://twitter.com/search?q=McDuffie",
         "local_score": 64.9
       },
       {
-        "title": "シャドウの好き",
-        "canonical": "シャドウの好き",
+        "title": "Josh Allen",
+        "canonical": "josh allen",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 8,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E3%82%B7%E3%83%A3%E3%83%89%E3%82%A6%E3%81%AE%E5%A5%BD%E3%81%8D",
+        "source_url": "https://twitter.com/search?q=Josh%20Allen",
         "local_score": 60.2
       },
       {
-        "title": "Ertz",
-        "canonical": "ertz",
+        "title": "geco",
+        "canonical": "geco",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 9,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Ertz",
+        "source_url": "https://twitter.com/search?q=geco",
         "local_score": 55.4
       },
       {
-        "title": "Kabir Is God",
-        "canonical": "kabir is god",
+        "title": "फतेह सिंह",
+        "canonical": "फतेह सिंह",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 10,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Kabir%20Is%20God",
+        "source_url": "https://twitter.com/search?q=%E0%A4%AB%E0%A4%A4%E0%A5%87%E0%A4%B9%20%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9",
         "local_score": 50.7
       },
       {
-        "title": "Tanner McKee",
-        "canonical": "tanner mckee",
+        "title": "Broncos",
+        "canonical": "broncos",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 11,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Tanner%20McKee",
+        "source_url": "https://twitter.com/search?q=Broncos",
         "local_score": 46.0
       },
       {
-        "title": "भारत रत्न",
-        "canonical": "भारत रत्न",
+        "title": "Darnold",
+        "canonical": "darnold",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 12,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8",
+        "source_url": "https://twitter.com/search?q=Darnold",
         "local_score": 41.2
       },
       {
-        "title": "Jake Paul",
-        "canonical": "jake paul",
+        "title": "जोरावर सिंह",
+        "canonical": "जोरावर सिंह",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 13,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Jake%20Paul",
+        "source_url": "https://twitter.com/search?q=%E0%A4%9C%E0%A5%8B%E0%A4%B0%E0%A4%BE%E0%A4%B5%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9",
         "local_score": 36.5
       },
       {
-        "title": "Santa",
-        "canonical": "santa",
+        "title": "MAGIC LOVER Q17",
+        "canonical": "magic lover q17",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 14,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=Santa",
+        "source_url": "https://twitter.com/search?q=MAGIC%20LOVER%20Q17",
         "local_score": 31.8
       },
       {
-        "title": "フルハウス",
-        "canonical": "フルハウス",
+        "title": "Snape",
+        "canonical": "snape",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 15,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E3%83%95%E3%83%AB%E3%83%8F%E3%82%A6%E3%82%B9",
+        "source_url": "https://twitter.com/search?q=Snape",
         "local_score": 27.0
       },
       {
-        "title": "電脳コイル",
-        "canonical": "電脳コイル",
+        "title": "DJ Moore",
+        "canonical": "dj moore",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 16,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E9%9B%BB%E8%84%B3%E3%82%B3%E3%82%A4%E3%83%AB",
+        "source_url": "https://twitter.com/search?q=DJ%20Moore",
         "local_score": 22.3
       },
       {
-        "title": "पंडित मदन मोहन मालवीय",
-        "canonical": "पंडित मदन मोहन मालवीय",
+        "title": "ゼラニウム",
+        "canonical": "ゼラニウム",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 17,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E0%A4%AA%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%A4%20%E0%A4%AE%E0%A4%A6%E0%A4%A8%20%E0%A4%AE%E0%A5%8B%E0%A4%B9%E0%A4%A8%20%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%B5%E0%A5%80%E0%A4%AF",
+        "source_url": "https://twitter.com/search?q=%E3%82%BC%E3%83%A9%E3%83%8B%E3%82%A6%E3%83%A0",
         "local_score": 17.5
       },
       {
-        "title": "年末調整",
-        "canonical": "年末調整",
+        "title": "KANA",
+        "canonical": "kana",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 18,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4",
+        "source_url": "https://twitter.com/search?q=KANA",
         "local_score": 12.8
       },
       {
-        "title": "ニアジョイ",
-        "canonical": "ニアジョイ",
+        "title": "メイガス",
+        "canonical": "メイガス",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 19,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4",
+        "source_url": "https://twitter.com/search?q=%E3%83%A1%E3%82%A4%E3%82%AC%E3%82%B9",
         "local_score": 8.1
       },
       {
-        "title": "JINGLE ROCK STAR JUHOON",
-        "canonical": "jingle rock star juhoon",
+        "title": "中山大障害",
+        "canonical": "中山大障害",
         "channel_code": "x",
         "channel_name": "X / Twitter",
         "rank": 20,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://twitter.com/search?q=JINGLE%20ROCK%20STAR%20JUHOON",
+        "source_url": "https://twitter.com/search?q=%E4%B8%AD%E5%B1%B1%E5%A4%A7%E9%9A%9C%E5%AE%B3",
         "local_score": 3.3
       }
     ],
@@ -1074,368 +1090,299 @@
     ],
     "youtube": [
       {
-        "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
-        "canonical": "a brawlidays to remember brawl stars animation",
+        "title": "Mela Official Teaser | Mammootty | Nithish Sahadev | Mammootty Kampany",
+        "canonical": "mela official teaser mammootty nithish sahadev mammootty kampany",
         "channel_code": "youtube",
         "channel_name": "YouTube",
         "rank": 1,
-        "metric_text": "8,779,384 views",
-        "metric": 8779384,
-        "published_at": "2026-12-24T07:59:23Z",
-        "age_hours": 21.71,
-        "source_url": "https://www.youtube.com/watch?v=OrifKP5qt3c",
-        "region": "BR",
-        "video_id": "OrifKP5qt3c",
-        "channel_title": "Brawl Stars",
-        "image": "https://i.ytimg.com/vi/OrifKP5qt3c/hqdefault.jpg",
+        "metric_text": "2,205,815 views",
+        "metric": 2205815,
+        "published_at": "2026-12-24T18:30:07Z",
+        "age_hours": 35.13,
+        "source_url": "https://www.youtube.com/watch?v=SofajTYAML8",
+        "region": "GB",
+        "video_id": "SofajTYAML8",
+        "channel_title": "Mammootty Kampany",
+        "image": "https://i.ytimg.com/vi/SofajTYAML8/hqdefault.jpg",
         "regions": [
-          "BR",
           "GB",
-          "JP",
-          "US"
+          "IN"
         ],
-        "region_count": 4,
-        "local_score": 99.2
+        "region_count": 2,
+        "local_score": 96.3
       },
       {
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "canonical": "hollow knight silksong steelslayer teaser",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+        "canonical": "oswald official trailer streaming on disney+ february 17",
         "channel_code": "youtube",
         "channel_name": "YouTube",
         "rank": 2,
-        "metric_text": "5,098,454 views",
-        "metric": 5098454,
-        "published_at": "2026-12-23T05:11:30Z",
-        "age_hours": 48.51,
-        "source_url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
-        "region": "BR",
-        "video_id": "CEJm5_Rj8VY",
-        "channel_title": "Team Cherry",
-        "image": "https://i.ytimg.com/vi/CEJm5_Rj8VY/hqdefault.jpg",
+        "metric_text": "2,050,277 views",
+        "metric": 2050277,
+        "published_at": "2026-12-25T15:04:41Z",
+        "age_hours": 14.55,
+        "source_url": "https://www.youtube.com/watch?v=RUEoBAXjhls",
+        "region": "US",
+        "video_id": "RUEoBAXjhls",
+        "channel_title": "Disney",
+        "image": "https://i.ytimg.com/vi/RUEoBAXjhls/hqdefault.jpg",
         "regions": [
-          "BR",
-          "GB",
-          "US"
+          "US",
+          "GB"
         ],
-        "region_count": 3,
-        "local_score": 94.9
+        "region_count": 2,
+        "local_score": 92.7
       },
       {
-        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-        "canonical": "travis scott burn this shit down from gtavi the album",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "canonical": "harry potter and the philosophers stone weeks ahead trailer hbo max",
         "channel_code": "youtube",
         "channel_name": "YouTube",
         "rank": 3,
-        "metric_text": "5,439,932 views",
-        "metric": 5439932,
-        "published_at": "2026-12-23T20:00:07Z",
-        "age_hours": 33.7,
-        "source_url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
-        "region": "GB",
-        "video_id": "vpx3xSFXfSo",
-        "channel_title": "Travis Scott",
-        "image": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
+        "metric_text": "1,333,200 views",
+        "metric": 1333200,
+        "published_at": "2026-12-25T10:01:27Z",
+        "age_hours": 19.6,
+        "source_url": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
+        "region": "US",
+        "video_id": "DgVW9W2AfUk",
+        "channel_title": "HBO Max",
+        "image": "https://i.ytimg.com/vi/DgVW9W2AfUk/hqdefault.jpg",
         "regions": [
-          "GB",
-          "US"
+          "US",
+          "GB"
         ],
         "region_count": 2,
-        "local_score": 88.1
+        "local_score": 88.4
       },
       {
-        "title": "The Legend of Zelda – Official Trailer",
-        "canonical": "the legend of zelda official trailer",
+        "title": "Krillion But Every Plankton = Punishment",
+        "canonical": "krillion but every plankton punishment",
         "channel_code": "youtube",
         "channel_name": "YouTube",
         "rank": 4,
-        "metric_text": "15,795,531 views",
-        "metric": 15795531,
-        "published_at": "2026-12-22T14:07:52Z",
-        "age_hours": 63.57,
-        "source_url": "https://www.youtube.com/watch?v=nij2SeF120M",
-        "region": "GB",
-        "video_id": "nij2SeF120M",
-        "channel_title": "Nintendo of America",
-        "image": "https://i.ytimg.com/vi/nij2SeF120M/hqdefault.jpg",
+        "metric_text": "1,349,630 views",
+        "metric": 1349630,
+        "published_at": "2026-12-25T13:42:16Z",
+        "age_hours": 15.92,
+        "source_url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM",
+        "region": "US",
+        "video_id": "Cu2Le1GsOzM",
+        "channel_title": "Joe Bart Games",
+        "image": "https://i.ytimg.com/vi/Cu2Le1GsOzM/hqdefault.jpg",
         "regions": [
-          "GB",
-          "US"
+          "US",
+          "GB"
         ],
         "region_count": 2,
-        "local_score": 85.9
+        "local_score": 84.9
+      },
+      {
+        "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
+        "canonical": "top christmas songs of all time playlist best christmas music 2026",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 5,
+        "metric_text": "1,784,682 views",
+        "metric": 1784682,
+        "published_at": "2026-12-24T13:45:38Z",
+        "age_hours": 39.87,
+        "source_url": "https://www.youtube.com/watch?v=sYpGJoqr3T8",
+        "region": "US",
+        "video_id": "sYpGJoqr3T8",
+        "channel_title": "Christmas Songs and Carols - Love to Sing",
+        "image": "https://i.ytimg.com/vi/sYpGJoqr3T8/hqdefault.jpg",
+        "regions": [
+          "US",
+          "GB"
+        ],
+        "region_count": 2,
+        "local_score": 81.7
       },
       {
         "title": "Asareeri - Official Trailer | Fahadh Faasil |C. Premkumar|Govind Vasantha | Dr Ishari K Ganesh |VELS",
         "canonical": "asareeri official trailer fahadh faasil c premkumargovind vasantha dr ishari k ganesh vels",
         "channel_code": "youtube",
         "channel_name": "YouTube",
-        "rank": 5,
-        "metric_text": "1,393,841 views",
-        "metric": 1393841,
+        "rank": 6,
+        "metric_text": "2,738,281 views",
+        "metric": 2738281,
         "published_at": "2026-12-24T14:16:56Z",
-        "age_hours": 15.42,
+        "age_hours": 39.35,
         "source_url": "https://www.youtube.com/watch?v=Qv9jUuDRHMA",
-        "region": "IN",
+        "region": "GB",
         "video_id": "Qv9jUuDRHMA",
         "channel_title": "Lahari Music",
         "image": "https://i.ytimg.com/vi/Qv9jUuDRHMA/hqdefault.jpg",
         "regions": [
-          "IN",
+          "GB",
+          "IN"
+        ],
+        "region_count": 2,
+        "local_score": 78.8
+      },
+      {
+        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+        "canonical": "did we just spot godzilla junior in the gxk supernova trailer",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 7,
+        "metric_text": "231,455 views",
+        "metric": 231455,
+        "published_at": "2026-12-25T15:00:02Z",
+        "age_hours": 14.63,
+        "source_url": "https://www.youtube.com/watch?v=_gCiby6eXCs",
+        "region": "US",
+        "video_id": "_gCiby6eXCs",
+        "channel_title": "Goji Center",
+        "image": "https://i.ytimg.com/vi/_gCiby6eXCs/hqdefault.jpg",
+        "regions": [
+          "US",
           "GB"
         ],
         "region_count": 2,
-        "local_score": 79.1
+        "local_score": 71.5
+      },
+      {
+        "title": "I Got A Truck Driving Job…",
+        "canonical": "i got a truck driving job",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 8,
+        "metric_text": "297,093 views",
+        "metric": 297093,
+        "published_at": "2026-12-25T23:00:08Z",
+        "age_hours": 6.63,
+        "source_url": "https://www.youtube.com/watch?v=n_DQUtbAf0M",
+        "region": "US",
+        "video_id": "n_DQUtbAf0M",
+        "channel_title": "CaseOh",
+        "image": "https://i.ytimg.com/vi/n_DQUtbAf0M/hqdefault.jpg",
+        "regions": [
+          "US",
+          "GB"
+        ],
+        "region_count": 2,
+        "local_score": 68.3
+      },
+      {
+        "title": "7 Days DOG Sitting With Moody! (Roblox)",
+        "canonical": "7 days dog sitting with moody roblox",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 9,
+        "metric_text": "676,236 views",
+        "metric": 676236,
+        "published_at": "2026-12-19T14:15:31Z",
+        "age_hours": 159.37,
+        "source_url": "https://www.youtube.com/watch?v=xaNsmsON4fM",
+        "region": "US",
+        "video_id": "xaNsmsON4fM",
+        "channel_title": "Cutie The Bunny",
+        "image": "https://i.ytimg.com/vi/xaNsmsON4fM/hqdefault.jpg",
+        "regions": [
+          "US",
+          "GB"
+        ],
+        "region_count": 2,
+        "local_score": 66.0
       },
       {
         "title": "ILL - Official Holiday 2026 Trailer",
         "canonical": "ill official holiday 2026 trailer",
         "channel_code": "youtube",
         "channel_name": "YouTube",
-        "rank": 6,
-        "metric_text": "501,305 views",
-        "metric": 501305,
+        "rank": 10,
+        "metric_text": "1,207,895 views",
+        "metric": 1207895,
         "published_at": "2026-12-24T19:50:36Z",
-        "age_hours": 9.86,
+        "age_hours": 33.78,
         "source_url": "https://www.youtube.com/watch?v=-62GYyz8Jvk",
-        "region": "GB",
+        "region": "US",
         "video_id": "-62GYyz8Jvk",
         "channel_title": "IGN",
         "image": "https://i.ytimg.com/vi/-62GYyz8Jvk/hqdefault.jpg",
         "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 74.2
-      },
-      {
-        "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-        "canonical": "anything but ghosts official trailer hd only in theaters may 7",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 7,
-        "metric_text": "5,946,577 views",
-        "metric": 5946577,
-        "published_at": "2026-12-23T13:24:00Z",
-        "age_hours": 40.3,
-        "source_url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
-        "region": "GB",
-        "video_id": "4uzj1c_PFMM",
-        "channel_title": "Focus Features",
-        "image": "https://i.ytimg.com/vi/4uzj1c_PFMM/hqdefault.jpg",
-        "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 73.9
-      },
-      {
-        "title": "KING | Official Trailer | Releasing at PVR INOX on Dec 24!",
-        "canonical": "king official trailer releasing at pvr inox on dec 24",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 8,
-        "metric_text": "1,730,927 views",
-        "metric": 1730927,
-        "published_at": "2026-12-23T04:31:43Z",
-        "age_hours": 49.18,
-        "source_url": "https://www.youtube.com/watch?v=qKGCxBLO3FU",
-        "region": "IN",
-        "video_id": "qKGCxBLO3FU",
-        "channel_title": "INOX Movies",
-        "image": "https://i.ytimg.com/vi/qKGCxBLO3FU/hqdefault.jpg",
-        "regions": [
-          "IN",
+          "US",
           "GB"
         ],
         "region_count": 2,
-        "local_score": 68.7
+        "local_score": 63.2
       },
       {
-        "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-        "canonical": "christmas songs playlist top christmas songs of all time playlist 2026 best christmas music",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 9,
-        "metric_text": "4,192,278 views",
-        "metric": 4192278,
-        "published_at": "2026-12-22T14:15:05Z",
-        "age_hours": 63.45,
-        "source_url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-        "region": "GB",
-        "video_id": "NJI21Rwx64Y",
-        "channel_title": "Christmas Songs and Carols - Love to Sing",
-        "image": "https://i.ytimg.com/vi/NJI21Rwx64Y/hqdefault.jpg",
-        "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 66.3
-      },
-      {
-        "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-        "canonical": "funniest guess the elo of all time",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 10,
-        "metric_text": "1,167,638 views",
-        "metric": 1167638,
-        "published_at": "2026-12-24T18:40:30Z",
-        "age_hours": 11.03,
-        "source_url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
-        "region": "GB",
-        "video_id": "MjadgkqoWzs",
-        "channel_title": "GothamChess",
-        "image": "https://i.ytimg.com/vi/MjadgkqoWzs/hqdefault.jpg",
-        "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 61.0
-      },
-      {
-        "title": "Hermitcraft 11: Episode 31 - THE EGG QUARTERS!",
-        "canonical": "hermitcraft 11 episode 31 the egg quarters",
+        "title": "Ken Carson - deaf note (ft. Playboi Carti) [Official Video]",
+        "canonical": "ken carson deaf note ft playboi carti official video",
         "channel_code": "youtube",
         "channel_name": "YouTube",
         "rank": 11,
-        "metric_text": "542,289 views",
-        "metric": 542289,
-        "published_at": "2026-12-24T18:00:27Z",
-        "age_hours": 11.7,
-        "source_url": "https://www.youtube.com/watch?v=5ZAvIULIuFU",
-        "region": "GB",
-        "video_id": "5ZAvIULIuFU",
-        "channel_title": "Grian",
-        "image": "https://i.ytimg.com/vi/5ZAvIULIuFU/hqdefault.jpg",
+        "metric_text": "437,900 views",
+        "metric": 437900,
+        "published_at": "2026-12-25T17:01:15Z",
+        "age_hours": 12.61,
+        "source_url": "https://www.youtube.com/watch?v=IheUzodzG3w",
+        "region": "US",
+        "video_id": "IheUzodzG3w",
+        "channel_title": "Ken Carson",
+        "image": "https://i.ytimg.com/vi/IheUzodzG3w/hqdefault.jpg",
         "regions": [
-          "GB",
-          "US"
+          "US",
+          "GB"
         ],
         "region_count": 2,
-        "local_score": 56.4
+        "local_score": 58.2
       },
       {
-        "title": "Path of Titans: Gondwa TLC Update - Launch Trailer - Featuring Daisy Ridley",
-        "canonical": "path of titans gondwa tlc update launch trailer featuring daisy ridley",
+        "title": "New Year Special #VIDEO | #Raushan Rohi | 2027 में जलवा जारी रहतौ | #Srishti Bharti | Maghi Song",
+        "canonical": "new year special video raushan rohi 2027 में जलवा जारी रहतौ srishti bharti maghi song",
         "channel_code": "youtube",
         "channel_name": "YouTube",
         "rank": 12,
-        "metric_text": "615,994 views",
-        "metric": 615994,
-        "published_at": "2026-12-24T20:30:10Z",
-        "age_hours": 9.2,
-        "source_url": "https://www.youtube.com/watch?v=CwC36Rf0znU",
-        "region": "GB",
-        "video_id": "CwC36Rf0znU",
-        "channel_title": "Path of Titans",
-        "image": "https://i.ytimg.com/vi/CwC36Rf0znU/hqdefault.jpg",
-        "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 53.0
-      },
-      {
-        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
-        "canonical": "3 body problem season 2 official trailer netflix",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 13,
-        "metric_text": "2,043,383 views",
-        "metric": 2043383,
-        "published_at": "2026-12-23T15:00:01Z",
-        "age_hours": 38.7,
-        "source_url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
-        "region": "GB",
-        "video_id": "_7NcHgMewJk",
-        "channel_title": "Netflix",
-        "image": "https://i.ytimg.com/vi/_7NcHgMewJk/hqdefault.jpg",
-        "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 51.0
-      },
-      {
-        "title": "I Became a NINJA to RESCUE GIRLS in Minecraft..",
-        "canonical": "i became a ninja to rescue girls in minecraft",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 14,
-        "metric_text": "473,584 views",
-        "metric": 473584,
-        "published_at": "2026-12-24T15:00:21Z",
-        "age_hours": 14.7,
-        "source_url": "https://www.youtube.com/watch?v=SbLs_ZpsdnM",
-        "region": "GB",
-        "video_id": "SbLs_ZpsdnM",
-        "channel_title": "Cash",
-        "image": "https://i.ytimg.com/vi/SbLs_ZpsdnM/hqdefault.jpg",
-        "regions": [
-          "GB",
-          "US"
-        ],
-        "region_count": 2,
-        "local_score": 45.5
-      },
-      {
-        "title": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
-        "canonical": "om fa fa fa official video song dhanush mammootty sai pallavi rajkumar sai abhyankkar",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 15,
-        "metric_text": "8,652,091 views",
-        "metric": 8652091,
-        "published_at": "2026-12-22T09:30:38Z",
-        "age_hours": 68.19,
-        "source_url": "https://www.youtube.com/watch?v=OZsEX6C9djo",
+        "metric_text": "1,284,861 views",
+        "metric": 1284861,
+        "published_at": "2026-12-24T11:31:07Z",
+        "age_hours": 42.11,
+        "source_url": "https://www.youtube.com/watch?v=yP5K5CTE-Qk",
         "region": "IN",
-        "video_id": "OZsEX6C9djo",
-        "channel_title": "Divo Music",
-        "image": "https://i.ytimg.com/vi/OZsEX6C9djo/hqdefault.jpg",
+        "video_id": "yP5K5CTE-Qk",
+        "channel_title": "Raushan Rohi Entertainment",
+        "image": "https://i.ytimg.com/vi/yP5K5CTE-Qk/hqdefault.jpg",
         "regions": [
           "IN"
         ],
         "region_count": 1,
-        "local_score": 42.4
+        "local_score": 52.8
       },
       {
-        "title": "MAZZEL / Round 12 -Dance Performance Video-",
-        "canonical": "mazzel round 12 dance performance video",
+        "title": "Rod Wave - Heaven or Hell (Official Video)",
+        "canonical": "rod wave heaven or hell official video",
         "channel_code": "youtube",
         "channel_name": "YouTube",
-        "rank": 16,
-        "metric_text": "380,769 views",
-        "metric": 380769,
-        "published_at": "2026-12-24T12:00:09Z",
-        "age_hours": 17.7,
-        "source_url": "https://www.youtube.com/watch?v=V1GT8pbx2eE",
-        "region": "JP",
-        "video_id": "V1GT8pbx2eE",
-        "channel_title": "MAZZEL",
-        "image": "https://i.ytimg.com/vi/V1GT8pbx2eE/hqdefault.jpg",
+        "rank": 13,
+        "metric_text": "717,415 views",
+        "metric": 717415,
+        "published_at": "2026-12-25T10:25:20Z",
+        "age_hours": 19.21,
+        "source_url": "https://www.youtube.com/watch?v=3Wa68E2ZtnY",
+        "region": "US",
+        "video_id": "3Wa68E2ZtnY",
+        "channel_title": "RodWave",
+        "image": "https://i.ytimg.com/vi/3Wa68E2ZtnY/hqdefault.jpg",
         "regions": [
-          "JP"
+          "US"
         ],
         "region_count": 1,
-        "local_score": 34.7
+        "local_score": 48.4
       },
       {
         "title": "Digga - Censored Greeze (Official Music Video)",
         "canonical": "digga censored greeze official music video",
         "channel_code": "youtube",
         "channel_name": "YouTube",
-        "rank": 17,
-        "metric_text": "263,500 views",
-        "metric": 263500,
+        "rank": 14,
+        "metric_text": "543,678 views",
+        "metric": 543678,
         "published_at": "2026-12-24T19:00:10Z",
-        "age_hours": 10.7,
+        "age_hours": 34.62,
         "source_url": "https://www.youtube.com/watch?v=RWpby40_HFE",
         "region": "GB",
         "video_id": "RWpby40_HFE",
@@ -1445,954 +1392,1017 @@
           "GB"
         ],
         "region_count": 1,
-        "local_score": 30.6
+        "local_score": 44.4
       },
       {
-        "title": "RESENHA 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka e Mari)",
-        "canonical": "resenha 011 feat dlima7 davi motta iguzin mc davi mc don juan gaab mc dricka e mari",
+        "title": "≒JOY - ロックスター様 / THE FIRST TAKE",
+        "canonical": "joy ロックスター様 the first take",
         "channel_code": "youtube",
         "channel_name": "YouTube",
-        "rank": 18,
-        "metric_text": "210,788 views",
-        "metric": 210788,
-        "published_at": "2026-12-24T15:45:35Z",
-        "age_hours": 13.94,
-        "source_url": "https://www.youtube.com/watch?v=53BNz94SJTQ",
-        "region": "BR",
-        "video_id": "53BNz94SJTQ",
-        "channel_title": "NEW FUNK",
-        "image": "https://i.ytimg.com/vi/53BNz94SJTQ/hqdefault.jpg",
-        "regions": [
-          "BR"
-        ],
-        "region_count": 1,
-        "local_score": 26.8
-      },
-      {
-        "title": "「任天堂ありがとう！」映画「ゼルダの伝説」の予告編が初公開に！ポリコレ要素のない実写化に海外ニキら大歓喜してしまう。一方でKotakuは・・・",
-        "canonical": "任天堂ありがとう映画ゼルダの伝説の予告編が初公開にポリコレ要素のない実写化に海外ニキら大歓喜してしまう一方でkotakuは",
-        "channel_code": "youtube",
-        "channel_name": "YouTube",
-        "rank": 19,
-        "metric_text": "390,281 views",
-        "metric": 390281,
-        "published_at": "2026-12-23T22:00:29Z",
-        "age_hours": 31.7,
-        "source_url": "https://www.youtube.com/watch?v=7CkJ0hNtrZQ",
+        "rank": 15,
+        "metric_text": "313,799 views",
+        "metric": 313799,
+        "published_at": "2026-12-25T13:00:11Z",
+        "age_hours": 16.62,
+        "source_url": "https://www.youtube.com/watch?v=1d5Kqmgl6Y8",
         "region": "JP",
-        "video_id": "7CkJ0hNtrZQ",
-        "channel_title": "プク太の世界時事ニュース",
-        "image": "https://i.ytimg.com/vi/7CkJ0hNtrZQ/hqdefault.jpg",
+        "video_id": "1d5Kqmgl6Y8",
+        "channel_title": "THE FIRST TAKE",
+        "image": "https://i.ytimg.com/vi/1d5Kqmgl6Y8/hqdefault.jpg",
         "regions": [
           "JP"
         ],
         "region_count": 1,
-        "local_score": 24.0
+        "local_score": 40.0
       },
       {
-        "title": "SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027)",
-        "canonical": "sonic 4 o filme trailer oficial estendido dublado 2027",
+        "title": "7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader",
+        "canonical": "7 minutoz henrique mendonça e blxck vilão itachi omniman e darth vader",
         "channel_code": "youtube",
         "channel_name": "YouTube",
-        "rank": 20,
-        "metric_text": "179,508 views",
-        "metric": 179508,
-        "published_at": "2026-12-24T16:01:31Z",
-        "age_hours": 13.68,
-        "source_url": "https://www.youtube.com/watch?v=01Rmdxj8nWg",
+        "rank": 16,
+        "metric_text": "191,146 views",
+        "metric": 191146,
+        "published_at": "2026-12-25T22:00:09Z",
+        "age_hours": 7.62,
+        "source_url": "https://www.youtube.com/watch?v=WYerqvIhSFs",
         "region": "BR",
-        "video_id": "01Rmdxj8nWg",
-        "channel_title": "ONE Media Brasil",
-        "image": "https://i.ytimg.com/vi/01Rmdxj8nWg/hqdefault.jpg",
+        "video_id": "WYerqvIhSFs",
+        "channel_title": "7 Minutoz",
+        "image": "https://i.ytimg.com/vi/WYerqvIhSFs/hqdefault.jpg",
         "regions": [
           "BR"
         ],
         "region_count": 1,
-        "local_score": 19.4
+        "local_score": 35.7
+      },
+      {
+        "title": "【海外の反応】ポリコレ改変を恐れるニコラスニキが実写版ゼルダの予告を見た結果【映画ゼルダの伝説予告】【翻訳】【ニコラス兄貴】【英語学習】",
+        "canonical": "海外の反応ポリコレ改変を恐れるニコラスニキが実写版ゼルダの予告を見た結果映画ゼルダの伝説予告翻訳ニコラス兄貴英語学習",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 17,
+        "metric_text": "148,481 views",
+        "metric": 148481,
+        "published_at": "2026-12-25T10:53:54Z",
+        "age_hours": 18.73,
+        "source_url": "https://www.youtube.com/watch?v=fcFYZ72dadQ",
+        "region": "JP",
+        "video_id": "fcFYZ72dadQ",
+        "channel_title": "【公式】Nicholas Light TV Official JP",
+        "image": "https://i.ytimg.com/vi/fcFYZ72dadQ/hqdefault.jpg",
+        "regions": [
+          "JP"
+        ],
+        "region_count": 1,
+        "local_score": 31.7
+      },
+      {
+        "title": "O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2",
+        "canonical": "o primeiro trailer oficial avenidabrasil2 está servido vad estreia 251 avenidabrasil2",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 18,
+        "metric_text": "66,189 views",
+        "metric": 66189,
+        "published_at": "2026-12-26T00:38:02Z",
+        "age_hours": 4.99,
+        "source_url": "https://www.youtube.com/watch?v=vLTCnS_oD4U",
+        "region": "BR",
+        "video_id": "vLTCnS_oD4U",
+        "channel_title": "TV Globo",
+        "image": "https://i.ytimg.com/vi/vLTCnS_oD4U/hqdefault.jpg",
+        "regions": [
+          "BR"
+        ],
+        "region_count": 1,
+        "local_score": 27.0
+      },
+      {
+        "title": "GTA 5 LIVE TRUCK GAMEPLAY  #gta5 #shortsfeed  #gaming",
+        "canonical": "gta 5 live truck gameplay gta5 shortsfeed gaming",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 19,
+        "metric_text": "2,385,065 views",
+        "metric": 2385065,
+        "published_at": "2026-12-26T03:31:22Z",
+        "age_hours": 2.1,
+        "source_url": "https://www.youtube.com/watch?v=b2lBhDBnLh8",
+        "region": "IN",
+        "video_id": "b2lBhDBnLh8",
+        "channel_title": "SANGU IS LIVE",
+        "image": "https://i.ytimg.com/vi/b2lBhDBnLh8/hqdefault.jpg",
+        "regions": [
+          "IN"
+        ],
+        "region_count": 1,
+        "local_score": 28.7
+      },
+      {
+        "title": "EU TENHO 10 SEGUNDOS PARA DESATIVAR UMA BOMBA E SALVAR O NATAL!",
+        "canonical": "eu tenho 10 segundos para desativar uma bomba e salvar o natal",
+        "channel_code": "youtube",
+        "channel_name": "YouTube",
+        "rank": 20,
+        "metric_text": "1,065,322 views",
+        "metric": 1065322,
+        "published_at": "2026-12-25T15:00:36Z",
+        "age_hours": 14.62,
+        "source_url": "https://www.youtube.com/watch?v=LxIHT-t4sqs",
+        "region": "BR",
+        "video_id": "LxIHT-t4sqs",
+        "channel_title": "Jazzghost",
+        "image": "https://i.ytimg.com/vi/LxIHT-t4sqs/hqdefault.jpg",
+        "regions": [
+          "BR"
+        ],
+        "region_count": 1,
+        "local_score": 23.9
       }
     ],
     "instagram": [],
     "bilibili": [
       {
-        "title": "晓艳魔咒学开课",
-        "canonical": "晓艳魔咒学开课",
+        "title": "凡人边界之战全面爆发",
+        "canonical": "凡人边界之战全面爆发",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 1,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png",
+        "source_url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E8%BE%B9%E7%95%8C%E4%B9%8B%E6%88%98%E5%85%A8%E9%9D%A2%E7%88%86%E5%8F%91",
+        "image": "https://i0.hdslb.com/bfs/legacy/647bba88c37449d0f5a2c69f1dff1373caf20797.png",
         "local_score": 93.3
       },
       {
-        "title": "影月月晒B站原神数据报告",
-        "canonical": "影月月晒b站原神数据报告",
+        "title": "TES回顾与369的两段旅程",
+        "canonical": "tes回顾与369的两段旅程",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 2,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E6%9C%88%E6%9C%88%E6%99%92B%E7%AB%99%E5%8E%9F%E7%A5%9E%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png",
+        "source_url": "https://search.bilibili.com/all?keyword=TES%E5%9B%9E%E9%A1%BE%E4%B8%8E369%E7%9A%84%E4%B8%A4%E6%AE%B5%E6%97%85%E7%A8%8B",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
         "local_score": 88.6
       },
       {
-        "title": "欣小萌学到真的狗熊哆嗦毛了",
-        "canonical": "欣小萌学到真的狗熊哆嗦毛了",
+        "title": "是谁还没生成B站年度报告",
+        "canonical": "是谁还没生成b站年度报告",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 3,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E5%AD%A6%E5%88%B0%E7%9C%9F%E7%9A%84%E7%8B%97%E7%86%8A%E5%93%86%E5%97%A6%E6%AF%9B%E4%BA%86",
+        "source_url": "https://search.bilibili.com/all?keyword=%E6%98%AF%E8%B0%81%E8%BF%98%E6%B2%A1%E7%94%9F%E6%88%90B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
         "image": "",
         "local_score": 83.9
       },
       {
-        "title": "凹凸世界新生第二篇章开播",
-        "canonical": "凹凸世界新生第二篇章开播",
+        "title": "TES官宣369离队",
+        "canonical": "tes官宣369离队",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 4,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%E6%96%B0%E7%94%9F",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png",
+        "source_url": "https://search.bilibili.com/all?keyword=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png",
         "local_score": 79.1
       },
       {
-        "title": "国产大模型年终报告",
-        "canonical": "国产大模型年终报告",
+        "title": "Anthropic禁止Claude杀害人类",
+        "canonical": "anthropic禁止claude杀害人类",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 5,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A",
-        "image": "",
+        "source_url": "https://search.bilibili.com/all?keyword=%E7%A6%81%E6%AD%A2Claude%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
         "local_score": 74.4
       },
       {
-        "title": "从微表情拆解许飞厉娜告密争议",
-        "canonical": "从微表情拆解许飞厉娜告密争议",
+        "title": "提前500天预定的世界第一餐厅",
+        "canonical": "提前500天预定的世界第一餐厅",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 6,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%BE%AE%E8%A1%A8%E6%83%85%E6%8B%86%E8%A7%A3%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE",
+        "source_url": "https://search.bilibili.com/all?keyword=%E6%8F%90%E5%89%8D500%E5%A4%A9%E9%A2%84%E5%AE%9A%E7%9A%84%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E9%A4%90%E5%8E%85",
         "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
         "local_score": 69.6
       },
       {
-        "title": "假如春晚小品全是网络热梗",
-        "canonical": "假如春晚小品全是网络热梗",
+        "title": "剧版哈利波特后续最新预告",
+        "canonical": "剧版哈利波特后续最新预告",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 7,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%98%A5%E6%99%9A%E5%B0%8F%E5%93%81%E5%85%A8%E6%98%AF%E7%BD%91%E7%BB%9C%E7%83%AD%E6%A2%97",
+        "source_url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%90%8E%E7%BB%AD%E6%9C%80%E6%96%B0%E9%A2%84%E5%91%8A",
         "image": "",
         "local_score": 64.9
       },
       {
-        "title": "FaZe老板称正在筹备大动作",
-        "canonical": "faze老板称正在筹备大动作",
+        "title": "国产芯片发展到什么程度了",
+        "canonical": "国产芯片发展到什么程度了",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 8,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=FaZe%E8%80%81%E6%9D%BF%E7%A7%B0%E6%AD%A3%E5%9C%A8%E7%AD%B9%E5%A4%87%E5%A4%A7%E5%8A%A8%E4%BD%9C",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
+        "source_url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E5%8F%91%E5%B1%95%E5%88%B0%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%A6%E4%BA%86",
+        "image": "",
         "local_score": 60.2
       },
       {
-        "title": "李佳航后悔没要陈赫送的电脑",
-        "canonical": "李佳航后悔没要陈赫送的电脑",
+        "title": "吴磊零下30度雪原骑马",
+        "canonical": "吴磊零下30度雪原骑马",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 9,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E6%9D%8E%E4%BD%B3%E8%88%AA%E5%90%8E%E6%82%94%E6%B2%A1%E8%A6%81%E9%99%88%E8%B5%AB%E9%80%81%E7%9A%84%E7%94%B5%E8%84%91",
+        "source_url": "https://search.bilibili.com/all?keyword=%E5%90%B4%E7%A3%8A%E9%9B%B6%E4%B8%8B30%E5%BA%A6%E9%9B%AA%E5%8E%9F%E9%AA%91%E9%A9%AC",
         "image": "",
         "local_score": 55.4
       },
       {
-        "title": "镇魂街项羽压制死神",
-        "canonical": "镇魂街项羽压制死神",
+        "title": "NBA历史首次父子对决",
+        "canonical": "nba历史首次父子对决",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 10,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E9%95%87%E9%AD%82%E8%A1%97%E9%A1%B9%E7%BE%BD%E5%8E%8B%E5%88%B6%E6%AD%BB%E7%A5%9E",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png",
+        "source_url": "https://search.bilibili.com/all?keyword=NBA%E5%8E%86%E5%8F%B2%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
+        "image": "",
         "local_score": 50.7
+      },
+      {
+        "title": "鸣潮二创已经卷到做电影了",
+        "canonical": "鸣潮二创已经卷到做电影了",
+        "channel_code": "bilibili",
+        "channel_name": "Bilibili",
+        "rank": 11,
+        "metric_text": "",
+        "metric": 0,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
+        "local_score": 46.0
+      },
+      {
+        "title": "王者王昭君梦江南皮肤爆料",
+        "canonical": "王者王昭君梦江南皮肤爆料",
+        "channel_code": "bilibili",
+        "channel_name": "Bilibili",
+        "rank": 12,
+        "metric_text": "",
+        "metric": 0,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E7%8E%8B%E6%98%AD%E5%90%9B%E6%A2%A6%E6%B1%9F%E5%8D%97%E7%9A%AE%E8%82%A4%E7%88%86%E6%96%99",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
+        "local_score": 41.2
+      },
+      {
+        "title": "UP主调查邵东观音岩污水",
+        "canonical": "up主调查邵东观音岩污水",
+        "channel_code": "bilibili",
+        "channel_name": "Bilibili",
+        "rank": 13,
+        "metric_text": "",
+        "metric": 0,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%B0%83%E6%9F%A5%E9%82%B5%E4%B8%9C%E8%A7%82%E9%9F%B3%E5%B2%A9%E6%B1%A1%E6%B0%B4",
+        "image": "",
+        "local_score": 36.5
+      },
+      {
+        "title": "锐评2026华语最烂歌曲",
+        "canonical": "锐评2026华语最烂歌曲",
+        "channel_code": "bilibili",
+        "channel_name": "Bilibili",
+        "rank": 14,
+        "metric_text": "",
+        "metric": 0,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://search.bilibili.com/all?keyword=%E9%94%90%E8%AF%842026%E5%8D%8E%E8%AF%AD%E6%9C%80%E7%83%82%E6%AD%8C%E6%9B%B2",
+        "image": "",
+        "local_score": 31.8
+      },
+      {
+        "title": "极限战场实机pv",
+        "canonical": "极限战场实机pv",
+        "channel_code": "bilibili",
+        "channel_name": "Bilibili",
+        "rank": 15,
+        "metric_text": "",
+        "metric": 0,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://search.bilibili.com/all?keyword=%E6%9E%81%E9%99%90%E6%88%98%E5%9C%BA%E5%AE%9E%E6%9C%BApv",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
+        "local_score": 27.0
+      },
+      {
+        "title": "美国芯片法案有何影响",
+        "canonical": "美国芯片法案有何影响",
+        "channel_code": "bilibili",
+        "channel_name": "Bilibili",
+        "rank": 16,
+        "metric_text": "",
+        "metric": 0,
+        "published_at": "2026-12-26T05:37:38.279661Z",
+        "age_hours": 0.0,
+        "source_url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D",
+        "image": "",
+        "local_score": 22.3
       },
       {
         "title": "用AI制作咒术回战真结局",
         "canonical": "用ai制作咒术回战真结局",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
-        "rank": 11,
+        "rank": 17,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
         "source_url": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98%E7%9C%9F%E7%BB%93%E5%B1%80",
         "image": "",
-        "local_score": 46.0
+        "local_score": 17.5
       },
       {
-        "title": "沈腾斯内普与魁地奇比赛",
-        "canonical": "沈腾斯内普与魁地奇比赛",
+        "title": "晓艳魔咒学开课",
+        "canonical": "晓艳魔咒学开课",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
-        "rank": 12,
+        "rank": 18,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E8%85%BE%E6%96%AF%E5%86%85%E6%99%AE%E4%B8%8E%E9%AD%81%E5%9C%B0%E5%A5%87%E6%AF%94%E8%B5%9B",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png",
-        "local_score": 41.2
+        "source_url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png",
+        "local_score": 12.8
       },
       {
         "title": "宇宙毁灭怎么不找找自己问题",
         "canonical": "宇宙毁灭怎么不找找自己问题",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
-        "rank": 13,
-        "metric_text": "",
-        "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E5%AE%87%E5%AE%99%E6%AF%81%E7%81%AD%E6%80%8E%E4%B9%88%E4%B8%8D%E6%89%BE%E6%89%BE%E8%87%AA%E5%B7%B1%E9%97%AE%E9%A2%98",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png",
-        "local_score": 36.5
-      },
-      {
-        "title": "自制动画替法老疼的人",
-        "canonical": "自制动画替法老疼的人",
-        "channel_code": "bilibili",
-        "channel_name": "Bilibili",
-        "rank": 14,
-        "metric_text": "",
-        "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E8%87%AA%E5%88%B6%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%B3%95%E8%80%81%E7%96%BC%E7%9A%84%E4%BA%BA",
-        "image": "",
-        "local_score": 31.8
-      },
-      {
-        "title": "新一代碳基大模型正式发布",
-        "canonical": "新一代碳基大模型正式发布",
-        "channel_code": "bilibili",
-        "channel_name": "Bilibili",
-        "rank": 15,
-        "metric_text": "",
-        "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E6%96%B0%E4%B8%80%E4%BB%A3%E7%A2%B3%E5%9F%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png",
-        "local_score": 27.0
-      },
-      {
-        "title": "2026足球年会",
-        "canonical": "2026足球年会",
-        "channel_code": "bilibili",
-        "channel_name": "Bilibili",
-        "rank": 16,
-        "metric_text": "",
-        "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=2026%E8%B6%B3%E7%90%83%E5%B9%B4%E4%BC%9A",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
-        "local_score": 22.3
-      },
-      {
-        "title": "王者王昭君梦江南皮肤PV",
-        "canonical": "王者王昭君梦江南皮肤pv",
-        "channel_code": "bilibili",
-        "channel_name": "Bilibili",
-        "rank": 17,
-        "metric_text": "",
-        "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E7%8E%8B%E6%98%AD%E5%90%9B%E6%A2%A6%E6%B1%9F%E5%8D%97%E7%9A%AE%E8%82%A4PV",
-        "image": "",
-        "local_score": 17.5
-      },
-      {
-        "title": "国模如何突破算力封锁",
-        "canonical": "国模如何突破算力封锁",
-        "channel_code": "bilibili",
-        "channel_name": "Bilibili",
-        "rank": 18,
-        "metric_text": "",
-        "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
-        "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E6%A8%A1%E5%A6%82%E4%BD%95%E7%AA%81%E7%A0%B4%E7%AE%97%E5%8A%9B%E5%B0%81%E9%94%81",
-        "image": "",
-        "local_score": 12.8
-      },
-      {
-        "title": "燕云x袁娅维破界周年宣传曲",
-        "canonical": "燕云x袁娅维破界周年宣传曲",
-        "channel_code": "bilibili",
-        "channel_name": "Bilibili",
         "rank": 19,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=%E7%87%95%E4%BA%91x%E8%A2%81%E5%A8%85%E7%BB%B4%E7%A0%B4%E7%95%8C%E5%91%A8%E5%B9%B4%E5%AE%A3%E4%BC%A0%E6%9B%B2",
-        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png",
+        "source_url": "https://search.bilibili.com/all?keyword=%E5%AE%87%E5%AE%99%E6%AF%81%E7%81%AD%E6%80%8E%E4%B9%88%E4%B8%8D%E6%89%BE%E6%89%BE%E8%87%AA%E5%B7%B1%E9%97%AE%E9%A2%98",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png",
         "local_score": 8.1
       },
       {
-        "title": "2026年抽象影视作品大赏",
-        "canonical": "2026年抽象影视作品大赏",
+        "title": "沈腾斯内普与魁地奇比赛",
+        "canonical": "沈腾斯内普与魁地奇比赛",
         "channel_code": "bilibili",
         "channel_name": "Bilibili",
         "rank": 20,
         "metric_text": "",
         "metric": 0,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E6%8A%BD%E8%B1%A1%E5%BD%B1%E8%A7%86%E4%BD%9C%E5%93%81%E5%A4%A7%E8%B5%8F",
-        "image": "",
+        "source_url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E8%85%BE%E6%96%AF%E5%86%85%E6%99%AE%E4%B8%8E%E9%AD%81%E5%9C%B0%E5%A5%87%E6%AF%94%E8%B5%9B",
+        "image": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png",
         "local_score": 3.3
       }
     ],
     "baidu": [
       {
-        "title": "大食物观 让中国餐桌更丰盛",
-        "canonical": "大食物观 让中国餐桌更丰盛",
+        "title": "老百姓的事就是大事",
+        "canonical": "老百姓的事就是大事",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 1,
-        "metric_text": "7,904,459 热度",
-        "metric": 7904459,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,904,858 热度",
+        "metric": 7904858,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B",
+        "source_url": "https://www.baidu.com/s?wd=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B",
         "local_score": 93.3
       },
       {
-        "title": "医院通报15岁少年做CT摔落后身亡",
-        "canonical": "医院通报15岁少年做ct摔落后身亡",
+        "title": "中纪委直接指导县级打掉一批小官大贪",
+        "canonical": "中纪委直接指导县级打掉一批小官大贪",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 2,
-        "metric_text": "7,808,565 热度",
-        "metric": 7808565,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,808,778 热度",
+        "metric": 7808778,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+        "source_url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA",
         "local_score": 89.7
       },
       {
-        "title": "京东2026年终奖公告",
-        "canonical": "京东2026年终奖公告",
+        "title": "被仅退款商家：平台问题最大",
+        "canonical": "被仅退款商家平台问题最大",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 3,
-        "metric_text": "7,713,568 热度",
-        "metric": 7713568,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,714,695 热度",
+        "metric": 7714695,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
+        "source_url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7",
         "local_score": 86.1
       },
       {
-        "title": "城市更新近4.8万个项目落地",
-        "canonical": "城市更新近48万个项目落地",
+        "title": "2026这些突破振奋人心",
+        "canonical": "2026这些突破振奋人心",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 4,
-        "metric_text": "7,616,993 热度",
-        "metric": 7616993,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,619,412 热度",
+        "metric": 7619412,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0",
+        "source_url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83",
         "local_score": 82.5
       },
       {
-        "title": "马斯克：日本正在走向衰亡",
-        "canonical": "马斯克日本正在走向衰亡",
+        "title": "演员周连生去世",
+        "canonical": "演员周连生去世",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 5,
-        "metric_text": "7,519,836 热度",
-        "metric": 7519836,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,523,951 热度",
+        "metric": 7523951,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1",
+        "source_url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96",
         "local_score": 78.9
       },
       {
-        "title": "马天宇给张萌写信选择不继续",
-        "canonical": "马天宇给张萌写信选择不继续",
+        "title": "舅舅出4万供上学 外甥毕业拒还钱",
+        "canonical": "舅舅出4万供上学 外甥毕业拒还钱",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 6,
-        "metric_text": "7,424,475 热度",
-        "metric": 7424475,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,425,908 热度",
+        "metric": 7425908,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%BB%99%E5%BC%A0%E8%90%8C%E5%86%99%E4%BF%A1%E9%80%89%E6%8B%A9%E4%B8%8D%E7%BB%A7%E7%BB%AD",
+        "source_url": "https://www.baidu.com/s?wd=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1",
         "local_score": 75.4
       },
       {
-        "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-        "canonical": "22岁女生痛经连吃6年布洛芬肾坏了",
+        "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+        "canonical": "女生担心被哥嫂吃绝户提前立遗嘱",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 7,
-        "metric_text": "7,334,200 热度",
-        "metric": 7334200,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,333,714 热度",
+        "metric": 7333714,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86",
+        "source_url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1",
         "local_score": 71.8
       },
       {
-        "title": "东北几乎全“紫”了",
-        "canonical": "东北几乎全紫了",
+        "title": "中国AI公司拒绝向Anthropic授权",
+        "canonical": "中国ai公司拒绝向anthropic授权",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 8,
-        "metric_text": "7,234,738 热度",
-        "metric": 7234738,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,235,519 热度",
+        "metric": 7235519,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86",
+        "source_url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83",
         "local_score": 68.2
       },
       {
-        "title": "“马车专业刚毕业 汽车已来了”",
-        "canonical": "马车专业刚毕业 汽车已来了",
+        "title": "总在凌晨2-4点醒可能是身体在求救",
+        "canonical": "总在凌晨24点醒可能是身体在求救",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 9,
-        "metric_text": "7,140,131 热度",
-        "metric": 7140131,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,138,972 热度",
+        "metric": 7138972,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D",
+        "source_url": "https://www.baidu.com/s?wd=%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91",
         "local_score": 64.6
       },
       {
-        "title": "许飞厉娜不和好",
-        "canonical": "许飞厉娜不和好",
+        "title": "章子怡芭莎封面被吐槽像网红",
+        "canonical": "章子怡芭莎封面被吐槽像网红",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 10,
-        "metric_text": "7,041,639 热度",
-        "metric": 7041639,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "7,042,631 热度",
+        "metric": 7042631,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD",
+        "source_url": "https://www.baidu.com/s?wd=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2",
         "local_score": 61.0
       },
       {
-        "title": "海底捞回应“午餐肉是假的”争议",
-        "canonical": "海底捞回应午餐肉是假的争议",
+        "title": "NBA首次父子对决",
+        "canonical": "nba首次父子对决",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 11,
-        "metric_text": "6,946,421 热度",
-        "metric": 6946421,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,948,686 热度",
+        "metric": 6948686,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%9B%9E%E5%BA%94%E2%80%9C%E5%8D%88%E9%A4%90%E8%82%89%E6%98%AF%E5%81%87%E7%9A%84%E2%80%9D%E4%BA%89%E8%AE%AE",
+        "source_url": "https://www.baidu.com/s?wd=NBA%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
         "local_score": 57.4
       },
       {
-        "title": "“没挣到钱不带对象不准回”系恶搞",
-        "canonical": "没挣到钱不带对象不准回系恶搞",
+        "title": "2027是无春年不宜婚嫁？专家辟谣",
+        "canonical": "2027是无春年不宜婚嫁专家辟谣",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 12,
-        "metric_text": "6,852,989 热度",
-        "metric": 6852989,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,857,826 热度",
+        "metric": 6857826,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B2%A1%E6%8C%A3%E5%88%B0%E9%92%B1%E4%B8%8D%E5%B8%A6%E5%AF%B9%E8%B1%A1%E4%B8%8D%E5%87%86%E5%9B%9E%E2%80%9D%E7%B3%BB%E6%81%B6%E6%90%9E",
+        "source_url": "https://www.baidu.com/s?wd=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3",
         "local_score": 53.8
       },
       {
-        "title": "“电子产品之母”爆发 价格大涨",
-        "canonical": "电子产品之母爆发 价格大涨",
+        "title": "22岁乡镇女教师厕所烧炭中毒身亡",
+        "canonical": "22岁乡镇女教师厕所烧炭中毒身亡",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 13,
-        "metric_text": "6,761,844 热度",
-        "metric": 6761844,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,757,563 热度",
+        "metric": 6757563,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%88%86%E5%8F%91+%E4%BB%B7%E6%A0%BC%E5%A4%A7%E6%B6%A8",
+        "source_url": "https://www.baidu.com/s?wd=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1",
         "local_score": 50.2
       },
       {
-        "title": "沈阳保洁大叔被上海冷到 直呼受不了",
-        "canonical": "沈阳保洁大叔被上海冷到 直呼受不了",
+        "title": "四川博主在哈尔滨玩一趟后买房定居",
+        "canonical": "四川博主在哈尔滨玩一趟后买房定居",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 14,
-        "metric_text": "6,657,158 热度",
-        "metric": 6657158,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,661,271 热度",
+        "metric": 6661271,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E8%A2%AB%E4%B8%8A%E6%B5%B7%E5%86%B7%E5%88%B0+%E7%9B%B4%E5%91%BC%E5%8F%97%E4%B8%8D%E4%BA%86",
+        "source_url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E5%8D%9A%E4%B8%BB%E5%9C%A8%E5%93%88%E5%B0%94%E6%BB%A8%E7%8E%A9%E4%B8%80%E8%B6%9F%E5%90%8E%E4%B9%B0%E6%88%BF%E5%AE%9A%E5%B1%85",
         "local_score": 46.6
       },
       {
-        "title": "金晨 午餐肉怎么这么像假的",
-        "canonical": "金晨 午餐肉怎么这么像假的",
+        "title": "李乃文事件要名单还是要反思",
+        "canonical": "李乃文事件要名单还是要反思",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 15,
-        "metric_text": "6,569,658 热度",
-        "metric": 6569658,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,563,819 热度",
+        "metric": 6563819,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E9%87%91%E6%99%A8+%E5%8D%88%E9%A4%90%E8%82%89%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%83%8F%E5%81%87%E7%9A%84",
+        "source_url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E4%BA%8B%E4%BB%B6%E8%A6%81%E5%90%8D%E5%8D%95%E8%BF%98%E6%98%AF%E8%A6%81%E5%8F%8D%E6%80%9D",
         "local_score": 43.0
       },
       {
-        "title": "王自健回应瘦脱相：帅哥不好演",
-        "canonical": "王自健回应瘦脱相帅哥不好演",
+        "title": "花3万多相亲被介绍负债4千万男子",
+        "canonical": "花3万多相亲被介绍负债4千万男子",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 16,
-        "metric_text": "6,467,776 热度",
-        "metric": 6467776,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,465,227 热度",
+        "metric": 6465227,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E7%8E%8B%E8%87%AA%E5%81%A5%E5%9B%9E%E5%BA%94%E7%98%A6%E8%84%B1%E7%9B%B8%EF%BC%9A%E5%B8%85%E5%93%A5%E4%B8%8D%E5%A5%BD%E6%BC%94",
+        "source_url": "https://www.baidu.com/s?wd=%E8%8A%B13%E4%B8%87%E5%A4%9A%E7%9B%B8%E4%BA%B2%E8%A2%AB%E4%BB%8B%E7%BB%8D%E8%B4%9F%E5%80%BA4%E5%8D%83%E4%B8%87%E7%94%B7%E5%AD%90",
         "local_score": 39.4
       },
       {
-        "title": "美国孕妇吸毒后身体歪曲似丧尸",
-        "canonical": "美国孕妇吸毒后身体歪曲似丧尸",
+        "title": "乘客凌晨2点起床赶地铁22号线首发",
+        "canonical": "乘客凌晨2点起床赶地铁22号线首发",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 17,
-        "metric_text": "6,374,723 热度",
-        "metric": 6374723,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,371,291 热度",
+        "metric": 6371291,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8",
+        "source_url": "https://www.baidu.com/s?wd=%E4%B9%98%E5%AE%A2%E5%87%8C%E6%99%A82%E7%82%B9%E8%B5%B7%E5%BA%8A%E8%B5%B6%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%A6%96%E5%8F%91",
         "local_score": 35.8
       },
       {
-        "title": "爱吃甜椒的天塌了",
-        "canonical": "爱吃甜椒的天塌了",
+        "title": "金主爱从雪坡滑下 金正恩笑容灿烂",
+        "canonical": "金主爱从雪坡滑下 金正恩笑容灿烂",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 18,
-        "metric_text": "6,275,607 热度",
-        "metric": 6275607,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,286,757 热度",
+        "metric": 6286757,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E7%94%9C%E6%A4%92%E7%9A%84%E5%A4%A9%E5%A1%8C%E4%BA%86",
+        "source_url": "https://www.baidu.com/s?wd=%E9%87%91%E4%B8%BB%E7%88%B1%E4%BB%8E%E9%9B%AA%E5%9D%A1%E6%BB%91%E4%B8%8B+%E9%87%91%E6%AD%A3%E6%81%A9%E7%AC%91%E5%AE%B9%E7%81%BF%E7%83%82",
         "local_score": 32.2
       },
       {
-        "title": "年底窃贼专挑这几种房子下手",
-        "canonical": "年底窃贼专挑这几种房子下手",
+        "title": "黄多多在妈妈的镜头下更漂亮了",
+        "canonical": "黄多多在妈妈的镜头下更漂亮了",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 19,
-        "metric_text": "6,183,819 热度",
-        "metric": 6183819,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,180,479 热度",
+        "metric": 6180479,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E5%B9%B4%E5%BA%95%E7%AA%83%E8%B4%BC%E4%B8%93%E6%8C%91%E8%BF%99%E5%87%A0%E7%A7%8D%E6%88%BF%E5%AD%90%E4%B8%8B%E6%89%8B",
+        "source_url": "https://www.baidu.com/s?wd=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86",
         "local_score": 28.6
       },
       {
-        "title": "厉娜哭到崩溃",
-        "canonical": "厉娜哭到崩溃",
+        "title": "妈妈被孩子当众说丑崩溃流泪",
+        "canonical": "妈妈被孩子当众说丑崩溃流泪",
         "channel_code": "baidu",
         "channel_name": "百度",
         "rank": 20,
-        "metric_text": "6,080,005 热度",
-        "metric": 6080005,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "6,079,819 热度",
+        "metric": 6079819,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://www.baidu.com/s?wd=%E5%8E%89%E5%A8%9C%E5%93%AD%E5%88%B0%E5%B4%A9%E6%BA%83",
+        "source_url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA",
         "local_score": 25.0
       }
     ],
     "weibo": [
       {
-        "title": "海底捞工作人员回应午餐肉像假的",
-        "canonical": "海底捞工作人员回应午餐肉像假的",
+        "title": "中国人均每年吃巧克力不到100克",
+        "canonical": "中国人均每年吃巧克力不到100克",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 1,
-        "metric_text": "2,142,392 热度",
-        "metric": 2142392,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "1,111,467 热度",
+        "metric": 1111467,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84",
+        "source_url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B",
         "category": "民生新闻",
-        "label": "新",
+        "label": "热",
         "local_score": 93.3
       },
       {
-        "title": "海底捞称午餐肉事件会与当事人沟通",
-        "canonical": "海底捞称午餐肉事件会与当事人沟通",
+        "title": "PEL",
+        "canonical": "pel",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 2,
-        "metric_text": "1,290,007 热度",
-        "metric": 1290007,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "784,686 热度",
+        "metric": 784686,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E4%BA%8B%E4%BB%B6%E4%BC%9A%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%B2%9F%E9%80%9A",
-        "category": "民生新闻",
+        "source_url": "https://s.weibo.com/weibo?q=PEL",
+        "category": "电竞",
         "label": "新",
-        "local_score": 89.0
+        "local_score": 89.2
       },
       {
-        "title": "城市更新让老百姓住得更舒心",
-        "canonical": "城市更新让老百姓住得更舒心",
+        "title": "30项硬举措护航民营经济",
+        "canonical": "30项硬举措护航民营经济",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 3,
-        "metric_text": "844,578 热度",
-        "metric": 844578,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "612,791 热度",
+        "metric": 612791,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83",
-        "category": "民生新闻",
+        "source_url": "https://s.weibo.com/weibo?q=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E",
+        "category": "国内时政",
         "label": "",
-        "local_score": 84.8
+        "local_score": 85.2
       },
       {
-        "title": "1.5cm肺结节2年后确诊肺癌",
-        "canonical": "15cm肺结节2年后确诊肺癌",
+        "title": "TES官宣369离队",
+        "canonical": "tes官宣369离队",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 4,
-        "metric_text": "780,987 热度",
-        "metric": 780987,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "564,043 热度",
+        "metric": 564043,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=1.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
-        "category": "民生新闻",
-        "label": "",
-        "local_score": 81.1
+        "source_url": "https://s.weibo.com/weibo?q=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+        "category": "电竞",
+        "label": "新",
+        "local_score": 81.5
       },
       {
-        "title": "医院通报15岁少年做CT摔落后身亡",
-        "canonical": "医院通报15岁少年做ct摔落后身亡",
+        "title": "存储芯片价格或将反转",
+        "canonical": "存储芯片价格或将反转",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 5,
-        "metric_text": "686,152 热度",
-        "metric": 686152,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "321,403 热度",
+        "metric": 321403,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
-        "category": "辟谣/通报",
-        "label": "新",
-        "local_score": 77.3
+        "source_url": "https://s.weibo.com/weibo?q=%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC",
+        "category": "财经,互联网",
+        "label": "",
+        "local_score": 77.1
       },
       {
-        "title": "马天宇张萌居然没和好",
-        "canonical": "马天宇张萌居然没和好",
+        "title": "金价暴跌核心原因",
+        "canonical": "金价暴跌核心原因",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 6,
-        "metric_text": "672,379 热度",
-        "metric": 672379,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "315,972 热度",
+        "metric": 315972,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD",
-        "category": "综艺",
-        "label": "新",
-        "local_score": 73.7
+        "source_url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0",
+        "category": "财经",
+        "label": "",
+        "local_score": 73.5
       },
       {
-        "title": "网传许艺馨怕转不了正",
-        "canonical": "网传许艺馨怕转不了正",
+        "title": "为啥有那么多人相信有假鸡蛋的原因",
+        "canonical": "为啥有那么多人相信有假鸡蛋的原因",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 7,
-        "metric_text": "609,099 热度",
-        "metric": 609099,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "286,205 热度",
+        "metric": 286205,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E7%BD%91%E4%BC%A0%E8%AE%B8%E8%89%BA%E9%A6%A8%E6%80%95%E8%BD%AC%E4%B8%8D%E4%BA%86%E6%AD%A3",
-        "category": "民生新闻",
-        "label": "新",
-        "local_score": 70.0
+        "source_url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0",
+        "category": "休闲",
+        "label": "",
+        "local_score": 69.7
       },
       {
-        "title": "后会友期居然只有纯稚和好了",
-        "canonical": "后会友期居然只有纯稚和好了",
+        "title": "詹姆斯拥抱布朗尼",
+        "canonical": "詹姆斯拥抱布朗尼",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 8,
-        "metric_text": "587,955 热度",
-        "metric": 587955,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "285,199 热度",
+        "metric": 285199,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%B1%85%E7%84%B6%E5%8F%AA%E6%9C%89%E7%BA%AF%E7%A8%9A%E5%92%8C%E5%A5%BD%E4%BA%86",
-        "category": "综艺",
+        "source_url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AF%E6%8B%A5%E6%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC",
+        "category": "体育",
         "label": "新",
-        "local_score": 66.3
+        "local_score": 66.1
       },
       {
-        "title": "京东2026年终奖公告",
-        "canonical": "京东2026年终奖公告",
+        "title": "向野的我们",
+        "canonical": "向野的我们",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 9,
-        "metric_text": "550,676 热度",
-        "metric": 550676,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "284,620 热度",
+        "metric": 284620,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
-        "category": "互联网",
-        "label": "",
-        "local_score": 62.7
+        "source_url": "https://s.weibo.com/weibo?q=%E5%90%91%E9%87%8E%E7%9A%84%E6%88%91%E4%BB%AC",
+        "category": "综艺",
+        "label": "新",
+        "local_score": 62.5
       },
       {
-        "title": "后会友期下期才是真结局",
-        "canonical": "后会友期下期才是真结局",
+        "title": "郑合惠子没在任宥纶面前犯过错",
+        "canonical": "郑合惠子没在任宥纶面前犯过错",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 10,
-        "metric_text": "539,921 热度",
-        "metric": 539921,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "283,714 热度",
+        "metric": 283714,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80",
+        "source_url": "https://s.weibo.com/weibo?q=%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E6%B2%A1%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E9%9D%A2%E5%89%8D%E7%8A%AF%E8%BF%87%E9%94%99",
         "category": "综艺",
-        "label": "新",
+        "label": "",
         "local_score": 59.0
       },
       {
-        "title": "王楚然把金晨拉到大家中间",
-        "canonical": "王楚然把金晨拉到大家中间",
+        "title": "拆迁款487万不买房住酒店",
+        "canonical": "拆迁款487万不买房住酒店",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 11,
-        "metric_text": "538,839 热度",
-        "metric": 538839,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "282,308 热度",
+        "metric": 282308,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%8A%8A%E9%87%91%E6%99%A8%E6%8B%89%E5%88%B0%E5%A4%A7%E5%AE%B6%E4%B8%AD%E9%97%B4",
-        "category": "综艺",
+        "source_url": "https://s.weibo.com/weibo?q=%E6%8B%86%E8%BF%81%E6%AC%BE487%E4%B8%87%E4%B8%8D%E4%B9%B0%E6%88%BF%E4%BD%8F%E9%85%92%E5%BA%97",
+        "category": "民生新闻",
         "label": "热",
-        "local_score": 55.5
+        "local_score": 55.4
       },
       {
-        "title": "许飞厉娜没和好",
-        "canonical": "许飞厉娜没和好",
+        "title": "22岁乡镇女教师厕所烧炭身亡",
+        "canonical": "22岁乡镇女教师厕所烧炭身亡",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 12,
-        "metric_text": "529,325 热度",
-        "metric": 529325,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "281,654 热度",
+        "metric": 281654,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD",
-        "category": "综艺",
-        "label": "新",
-        "local_score": 51.9
+        "source_url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1",
+        "category": "民生新闻",
+        "label": "热",
+        "local_score": 51.8
       },
       {
-        "title": "午餐肉小姐",
-        "canonical": "午餐肉小姐",
+        "title": "田曦薇张凌赫 脚尖摩挲",
+        "canonical": "田曦薇张凌赫 脚尖摩挲",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 13,
-        "metric_text": "496,632 热度",
-        "metric": 496632,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "280,863 热度",
+        "metric": 280863,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90",
-        "category": "艺人",
+        "source_url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E5%BC%A0%E5%87%8C%E8%B5%AB+%E8%84%9A%E5%B0%96%E6%91%A9%E6%8C%B2",
+        "category": "综艺",
         "label": "新",
         "local_score": 48.2
       },
       {
-        "title": "AI的发展速度被严重低估了",
-        "canonical": "ai的发展速度被严重低估了",
+        "title": "后会友期节目组太傲慢了",
+        "canonical": "后会友期节目组太傲慢了",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 14,
-        "metric_text": "390,209 热度",
-        "metric": 390209,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "279,299 热度",
+        "metric": 279299,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=AI%E7%9A%84%E5%8F%91%E5%B1%95%E9%80%9F%E5%BA%A6%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86",
-        "category": "互联网",
-        "label": "",
-        "local_score": 44.2
+        "source_url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86",
+        "category": "综艺",
+        "label": "热",
+        "local_score": 44.6
       },
       {
-        "title": "后会友期大结局",
-        "canonical": "后会友期大结局",
+        "title": "李奕臻 午餐肉好最爱午餐肉",
+        "canonical": "李奕臻 午餐肉好最爱午餐肉",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 15,
-        "metric_text": "387,919 热度",
-        "metric": 387919,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "278,332 热度",
+        "metric": 278332,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80",
-        "category": "综艺",
+        "source_url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%A5%95%E8%87%BB+%E5%8D%88%E9%A4%90%E8%82%89%E5%A5%BD%E6%9C%80%E7%88%B1%E5%8D%88%E9%A4%90%E8%82%89",
+        "category": "艺人",
         "label": "新",
-        "local_score": 40.6
+        "local_score": 41.0
       },
       {
-        "title": "金晨被曝耍大牌",
-        "canonical": "金晨被曝耍大牌",
+        "title": "黄多多在妈妈的镜头下更漂亮了",
+        "canonical": "黄多多在妈妈的镜头下更漂亮了",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 16,
-        "metric_text": "387,713 热度",
-        "metric": 387713,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "277,530 热度",
+        "metric": 277530,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E8%A2%AB%E6%9B%9D%E8%80%8D%E5%A4%A7%E7%89%8C",
+        "source_url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86",
         "category": "艺人",
-        "label": "新",
-        "local_score": 37.1
+        "label": "",
+        "local_score": 37.5
       },
       {
-        "title": "蒙古遭遇白灾",
-        "canonical": "蒙古遭遇白灾",
+        "title": "乒超空座率近九成",
+        "canonical": "乒超空座率近九成",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 17,
-        "metric_text": "381,619 热度",
-        "metric": 381619,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "276,127 热度",
+        "metric": 276127,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E8%92%99%E5%8F%A4%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE",
-        "category": "海外新闻",
+        "source_url": "https://s.weibo.com/weibo?q=%E4%B9%92%E8%B6%85%E7%A9%BA%E5%BA%A7%E7%8E%87%E8%BF%91%E4%B9%9D%E6%88%90",
+        "category": "体育",
         "label": "",
-        "local_score": 33.5
+        "local_score": 33.9
       },
       {
-        "title": "年终奖10万到账",
-        "canonical": "年终奖10万到账",
+        "title": "曝ally和韩奎真谈过",
+        "canonical": "曝ally和韩奎真谈过",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 18,
-        "metric_text": "369,033 热度",
-        "metric": 369033,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "274,985 热度",
+        "metric": 274985,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6",
-        "category": "幽默",
+        "source_url": "https://s.weibo.com/weibo?q=%E6%9B%9Dally%E5%92%8C%E9%9F%A9%E5%A5%8E%E7%9C%9F%E8%B0%88%E8%BF%87",
+        "category": "网红",
         "label": "",
-        "local_score": 29.8
+        "local_score": 30.3
       },
       {
-        "title": "美国孕妇吸毒后身体歪曲似丧尸",
-        "canonical": "美国孕妇吸毒后身体歪曲似丧尸",
+        "title": "22岁女教师烧炭轻生民警提供遗书",
+        "canonical": "22岁女教师烧炭轻生民警提供遗书",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 19,
-        "metric_text": "366,271 热度",
-        "metric": 366271,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "273,741 热度",
+        "metric": 273741,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8",
-        "category": "海外新闻",
-        "label": "",
-        "local_score": 26.2
+        "source_url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6",
+        "category": "民生新闻",
+        "label": "新",
+        "local_score": 26.7
       },
       {
-        "title": "张柏芝出来一下子就感觉大明星来了",
-        "canonical": "张柏芝出来一下子就感觉大明星来了",
+        "title": "美国一AI公司囤了850吨实体书",
+        "canonical": "美国一ai公司囤了850吨实体书",
         "channel_code": "weibo",
         "channel_name": "微博",
         "rank": 20,
-        "metric_text": "351,436 热度",
-        "metric": 351436,
-        "published_at": "2026-12-25T05:42:16.138024Z",
+        "metric_text": "272,455 热度",
+        "metric": 272455,
+        "published_at": "2026-12-26T05:37:38.279661Z",
         "age_hours": 0.0,
-        "source_url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%9F%8F%E8%8A%9D%E5%87%BA%E6%9D%A5%E4%B8%80%E4%B8%8B%E5%AD%90%E5%B0%B1%E6%84%9F%E8%A7%89%E5%A4%A7%E6%98%8E%E6%98%9F%E6%9D%A5%E4%BA%86",
-        "category": "艺人",
+        "source_url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6",
+        "category": "互联网",
         "label": "新",
-        "local_score": 22.6
+        "local_score": 23.1
       }
     ]
   },
   "rankings": {
     "global": [
       {
-        "id": "46e505c98343",
-        "canonical": "christmas",
-        "title": "Christmas",
+        "id": "2f8af4546720",
+        "canonical": "tes官宣369离队",
+        "title": "TES官宣369离队",
         "channel_count": 2,
         "channels": [
-          "x",
-          "youtube"
+          "bilibili",
+          "weibo"
         ],
         "signals": [
           {
-            "channel_code": "x",
-            "channel_name": "X / Twitter",
-            "rank": 1,
-            "metric_text": "",
-            "source_url": "https://twitter.com/search?q=Christmas"
+            "channel_code": "weibo",
+            "channel_name": "微博",
+            "rank": 4,
+            "metric_text": "564,043 热度",
+            "source_url": "https://s.weibo.com/weibo?q=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
           },
           {
-            "channel_code": "youtube",
-            "channel_name": "YouTube",
-            "rank": 9,
-            "metric_text": "4,192,278 views",
-            "source_url": "https://www.youtube.com/watch?v=NJI21Rwx64Y"
+            "channel_code": "bilibili",
+            "channel_name": "Bilibili",
+            "rank": 4,
+            "metric_text": "",
+            "source_url": "https://search.bilibili.com/all?keyword=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
           }
         ],
         "rank": 1,
-        "score": 100.0
+        "score": 94.5
       },
       {
-        "id": "d925b5d78bb6",
-        "canonical": "医院通报15岁少年做ct摔落后身亡",
-        "title": "医院通报15岁少年做CT摔落后身亡",
+        "id": "0aec1c8cc999",
+        "canonical": "黄多多在妈妈的镜头下更漂亮了",
+        "title": "黄多多在妈妈的镜头下更漂亮了",
         "channel_count": 2,
         "channels": [
           "baidu",
@@ -2400,83 +2410,47 @@
         ],
         "signals": [
           {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 2,
-            "metric_text": "7,808,565 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1"
-          },
-          {
             "channel_code": "weibo",
             "channel_name": "微博",
-            "rank": 5,
-            "metric_text": "686,152 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1"
+            "rank": 16,
+            "metric_text": "277,530 热度",
+            "source_url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86"
+          },
+          {
+            "channel_code": "baidu",
+            "channel_name": "百度",
+            "rank": 19,
+            "metric_text": "6,180,479 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86"
           }
         ],
         "rank": 2,
-        "score": 96.6
+        "score": 50.5
       },
       {
-        "id": "41e880438085",
-        "canonical": "京东2026年终奖公告",
-        "title": "京东2026年终奖公告",
-        "channel_count": 2,
+        "id": "9f2608a7febb",
+        "canonical": "warriors vs nuggets",
+        "title": "warriors vs nuggets",
+        "channel_count": 1,
         "channels": [
-          "baidu",
-          "weibo"
+          "google"
         ],
         "signals": [
           {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 3,
-            "metric_text": "7,713,568 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
-          },
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 9,
-            "metric_text": "550,676 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
+            "channel_code": "google",
+            "channel_name": "Google",
+            "rank": 1,
+            "metric_text": "2000+",
+            "source_url": "https://trends.google.com/trends/explore?geo=ID&q=warriors+vs+nuggets"
           }
         ],
         "rank": 3,
-        "score": 93.2
+        "score": 100.0
       },
       {
-        "id": "4e211a831461",
-        "canonical": "美国孕妇吸毒后身体歪曲似丧尸",
-        "title": "美国孕妇吸毒后身体歪曲似丧尸",
-        "channel_count": 2,
-        "channels": [
-          "baidu",
-          "weibo"
-        ],
-        "signals": [
-          {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 17,
-            "metric_text": "6,374,723 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8"
-          },
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 19,
-            "metric_text": "366,271 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8"
-          }
-        ],
-        "rank": 4,
-        "score": 45.9
-      },
-      {
-        "id": "58585de5bb1b",
-        "canonical": "a brawlidays to remember brawl stars animation",
-        "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
+        "id": "14568418ee93",
+        "canonical": "mela official teaser mammootty nithish sahadev mammootty kampany",
+        "title": "Mela Official Teaser | Mammootty | Nithish Sahadev | Mammootty Kampany",
         "channel_count": 1,
         "channels": [
           "youtube"
@@ -2486,37 +2460,17 @@
             "channel_code": "youtube",
             "channel_name": "YouTube",
             "rank": 1,
-            "metric_text": "8,779,384 views",
-            "source_url": "https://www.youtube.com/watch?v=OrifKP5qt3c"
+            "metric_text": "2,205,815 views",
+            "source_url": "https://www.youtube.com/watch?v=SofajTYAML8"
           }
         ],
-        "rank": 5,
-        "score": 93.3
+        "rank": 4,
+        "score": 96.3
       },
       {
-        "id": "350f28f169c6",
-        "canonical": "hollow knight silksong steelslayer teaser",
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "channel_count": 1,
-        "channels": [
-          "youtube"
-        ],
-        "signals": [
-          {
-            "channel_code": "youtube",
-            "channel_name": "YouTube",
-            "rank": 2,
-            "metric_text": "5,098,454 views",
-            "source_url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
-          }
-        ],
-        "rank": 6,
-        "score": 89.3
-      },
-      {
-        "id": "a744f22c202e",
-        "canonical": "wintersolstice",
-        "title": "#wintersolstice",
+        "id": "1094ab7fedc9",
+        "canonical": "christmaseve",
+        "title": "#christmaseve",
         "channel_count": 1,
         "channels": [
           "tiktok"
@@ -2526,17 +2480,57 @@
             "channel_code": "tiktok",
             "channel_name": "TikTok",
             "rank": 1,
-            "metric_text": "18.4K posts · 26.6M views",
-            "source_url": "https://www.tiktok.com/tag/wintersolstice"
+            "metric_text": "129.6K posts · 181.3M views",
+            "source_url": "https://www.tiktok.com/tag/christmaseve"
+          }
+        ],
+        "rank": 5,
+        "score": 93.3
+      },
+      {
+        "id": "a04054b5f586",
+        "canonical": "年末は正月はそうだ引き放題",
+        "title": "#年末は正月はそうだ引き放題",
+        "channel_count": 1,
+        "channels": [
+          "x"
+        ],
+        "signals": [
+          {
+            "channel_code": "x",
+            "channel_name": "X / Twitter",
+            "rank": 1,
+            "metric_text": "",
+            "source_url": "https://twitter.com/search?q=%23%E5%B9%B4%E6%9C%AB%E3%81%AF%E6%AD%A3%E6%9C%88%E3%81%AF%E3%81%9D%E3%81%86%E3%81%A0%E5%BC%95%E3%81%8D%E6%94%BE%E9%A1%8C"
+          }
+        ],
+        "rank": 6,
+        "score": 93.3
+      },
+      {
+        "id": "3533a8b16eb3",
+        "canonical": "中国人均每年吃巧克力不到100克",
+        "title": "中国人均每年吃巧克力不到100克",
+        "channel_count": 1,
+        "channels": [
+          "weibo"
+        ],
+        "signals": [
+          {
+            "channel_code": "weibo",
+            "channel_name": "微博",
+            "rank": 1,
+            "metric_text": "1,111,467 热度",
+            "source_url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B"
           }
         ],
         "rank": 7,
-        "score": 87.8
+        "score": 93.3
       },
       {
-        "id": "34b334060d74",
-        "canonical": "大食物观 让中国餐桌更丰盛",
-        "title": "大食物观 让中国餐桌更丰盛",
+        "id": "ac8ee4b26932",
+        "canonical": "老百姓的事就是大事",
+        "title": "老百姓的事就是大事",
         "channel_count": 1,
         "channels": [
           "baidu"
@@ -2546,37 +2540,57 @@
             "channel_code": "baidu",
             "channel_name": "百度",
             "rank": 1,
-            "metric_text": "7,904,459 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B"
+            "metric_text": "7,904,858 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B"
           }
         ],
         "rank": 8,
-        "score": 87.8
+        "score": 93.3
       },
       {
-        "id": "bc112cb15b75",
-        "canonical": "海底捞工作人员回应午餐肉像假的",
-        "title": "海底捞工作人员回应午餐肉像假的",
+        "id": "8720d86dfe1a",
+        "canonical": "oswald official trailer streaming on disney+ february 17",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
         "channel_count": 1,
         "channels": [
-          "weibo"
+          "youtube"
         ],
         "signals": [
           {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 1,
-            "metric_text": "2,142,392 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84"
+            "channel_code": "youtube",
+            "channel_name": "YouTube",
+            "rank": 2,
+            "metric_text": "2,050,277 views",
+            "source_url": "https://www.youtube.com/watch?v=RUEoBAXjhls"
           }
         ],
         "rank": 9,
-        "score": 87.8
+        "score": 92.7
       },
       {
-        "id": "22a3b947079a",
-        "canonical": "海底捞称午餐肉事件会与当事人沟通",
-        "title": "海底捞称午餐肉事件会与当事人沟通",
+        "id": "044c92eead02",
+        "canonical": "中纪委直接指导县级打掉一批小官大贪",
+        "title": "中纪委直接指导县级打掉一批小官大贪",
+        "channel_count": 1,
+        "channels": [
+          "baidu"
+        ],
+        "signals": [
+          {
+            "channel_code": "baidu",
+            "channel_name": "百度",
+            "rank": 2,
+            "metric_text": "7,808,778 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA"
+          }
+        ],
+        "rank": 10,
+        "score": 89.7
+      },
+      {
+        "id": "5295fd5b5bdf",
+        "canonical": "pel",
+        "title": "PEL",
         "channel_count": 1,
         "channels": [
           "weibo"
@@ -2586,12 +2600,32 @@
             "channel_code": "weibo",
             "channel_name": "微博",
             "rank": 2,
-            "metric_text": "1,290,007 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E4%BA%8B%E4%BB%B6%E4%BC%9A%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%B2%9F%E9%80%9A"
+            "metric_text": "784,686 热度",
+            "source_url": "https://s.weibo.com/weibo?q=PEL"
           }
         ],
-        "rank": 10,
-        "score": 83.7
+        "rank": 11,
+        "score": 89.2
+      },
+      {
+        "id": "a0e3d839b326",
+        "canonical": "stephen curry",
+        "title": "stephen curry",
+        "channel_count": 1,
+        "channels": [
+          "google"
+        ],
+        "signals": [
+          {
+            "channel_code": "google",
+            "channel_name": "Google",
+            "rank": 2,
+            "metric_text": "500+",
+            "source_url": "https://trends.google.com/trends/explore?geo=MX&q=stephen+curry"
+          }
+        ],
+        "rank": 12,
+        "score": 89.1
       },
       {
         "id": "31dd4fbe3fa2",
@@ -2610,13 +2644,13 @@
             "source_url": "https://www.reddit.com/r/interesting/comments/1xyc9uq/ultimate_uno_reverse_card/"
           }
         ],
-        "rank": 11,
-        "score": 83.4
+        "rank": 13,
+        "score": 88.6
       },
       {
-        "id": "d3c8d29987ca",
-        "canonical": "晓艳魔咒学开课",
-        "title": "晓艳魔咒学开课",
+        "id": "148ed733561d",
+        "canonical": "凡人边界之战全面爆发",
+        "title": "凡人边界之战全面爆发",
         "channel_count": 1,
         "channels": [
           "bilibili"
@@ -2627,16 +2661,16 @@
             "channel_name": "Bilibili",
             "rank": 1,
             "metric_text": "",
-            "source_url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE"
+            "source_url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E8%BE%B9%E7%95%8C%E4%B9%8B%E6%88%98%E5%85%A8%E9%9D%A2%E7%88%86%E5%8F%91"
           }
         ],
-        "rank": 12,
-        "score": 83.4
+        "rank": 14,
+        "score": 88.6
       },
       {
-        "id": "2f3e046f37c9",
-        "canonical": "texans",
-        "title": "Texans",
+        "id": "7069df1bcbc7",
+        "canonical": "学マス",
+        "title": "#学マス",
         "channel_count": 1,
         "channels": [
           "x"
@@ -2647,16 +2681,16 @@
             "channel_name": "X / Twitter",
             "rank": 2,
             "metric_text": "",
-            "source_url": "https://twitter.com/search?q=Texans"
+            "source_url": "https://twitter.com/search?q=%23%E5%AD%A6%E3%83%9E%E3%82%B9"
           }
         ],
-        "rank": 13,
-        "score": 83.3
+        "rank": 15,
+        "score": 88.6
       },
       {
-        "id": "4a0e4cc385b6",
-        "canonical": "travis scott burn this shit down from gtavi the album",
-        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+        "id": "1a55fa62c0cb",
+        "canonical": "harry potter and the philosophers stone weeks ahead trailer hbo max",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
         "channel_count": 1,
         "channels": [
           "youtube"
@@ -2666,57 +2700,17 @@
             "channel_code": "youtube",
             "channel_name": "YouTube",
             "rank": 3,
-            "metric_text": "5,439,932 views",
-            "source_url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
-          }
-        ],
-        "rank": 14,
-        "score": 82.9
-      },
-      {
-        "id": "d44bdaf0ed77",
-        "canonical": "nike",
-        "title": "nike",
-        "channel_count": 1,
-        "channels": [
-          "google"
-        ],
-        "signals": [
-          {
-            "channel_code": "google",
-            "channel_name": "Google",
-            "rank": 1,
-            "metric_text": "200+",
-            "source_url": "https://trends.google.com/trends/explore?geo=GB&q=nike"
-          }
-        ],
-        "rank": 15,
-        "score": 82.1
-      },
-      {
-        "id": "6af13134ed14",
-        "canonical": "the legend of zelda official trailer",
-        "title": "The Legend of Zelda – Official Trailer",
-        "channel_count": 1,
-        "channels": [
-          "youtube"
-        ],
-        "signals": [
-          {
-            "channel_code": "youtube",
-            "channel_name": "YouTube",
-            "rank": 4,
-            "metric_text": "15,795,531 views",
-            "source_url": "https://www.youtube.com/watch?v=nij2SeF120M"
+            "metric_text": "1,333,200 views",
+            "source_url": "https://www.youtube.com/watch?v=DgVW9W2AfUk"
           }
         ],
         "rank": 16,
-        "score": 80.8
+        "score": 88.4
       },
       {
-        "id": "5b380e8fbf18",
-        "canonical": "florence pugh",
-        "title": "florence pugh",
+        "id": "8383d24dfbf9",
+        "canonical": "किंग मूवी कलेक्शन",
+        "title": "किंग मूवी कलेक्शन",
         "channel_count": 1,
         "channels": [
           "google"
@@ -2725,18 +2719,38 @@
           {
             "channel_code": "google",
             "channel_name": "Google",
-            "rank": 2,
+            "rank": 3,
             "metric_text": "2000+",
-            "source_url": "https://trends.google.com/trends/explore?geo=US&q=florence+pugh"
+            "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97+%E0%A4%AE%E0%A5%82%E0%A4%B5%E0%A5%80+%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A4%A8"
           }
         ],
         "rank": 17,
-        "score": 80.8
+        "score": 86.2
       },
       {
-        "id": "c8900d1b3678",
-        "canonical": "城市更新让老百姓住得更舒心",
-        "title": "城市更新让老百姓住得更舒心",
+        "id": "1601f8b6b8e4",
+        "canonical": "被仅退款商家平台问题最大",
+        "title": "被仅退款商家：平台问题最大",
+        "channel_count": 1,
+        "channels": [
+          "baidu"
+        ],
+        "signals": [
+          {
+            "channel_code": "baidu",
+            "channel_name": "百度",
+            "rank": 3,
+            "metric_text": "7,714,695 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7"
+          }
+        ],
+        "rank": 18,
+        "score": 86.1
+      },
+      {
+        "id": "c55464b01225",
+        "canonical": "30项硬举措护航民营经济",
+        "title": "30项硬举措护航民营经济",
         "channel_count": 1,
         "channels": [
           "weibo"
@@ -2746,12 +2760,32 @@
             "channel_code": "weibo",
             "channel_name": "微博",
             "rank": 3,
-            "metric_text": "844,578 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83"
+            "metric_text": "612,791 热度",
+            "source_url": "https://s.weibo.com/weibo?q=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E"
           }
         ],
-        "rank": 18,
-        "score": 79.8
+        "rank": 19,
+        "score": 85.2
+      },
+      {
+        "id": "8e0cf2dc7543",
+        "canonical": "krillion but every plankton punishment",
+        "title": "Krillion But Every Plankton = Punishment",
+        "channel_count": 1,
+        "channels": [
+          "youtube"
+        ],
+        "signals": [
+          {
+            "channel_code": "youtube",
+            "channel_name": "YouTube",
+            "rank": 4,
+            "metric_text": "1,349,630 views",
+            "source_url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM"
+          }
+        ],
+        "rank": 20,
+        "score": 84.9
       },
       {
         "id": "41bd381ab180",
@@ -2770,13 +2804,13 @@
             "source_url": "https://www.reddit.com/r/movies/comments/1xxrjzr/robert_pattinson_to_play_james_bond_in_denis/"
           }
         ],
-        "rank": 19,
-        "score": 79.2
+        "rank": 21,
+        "score": 84.2
       },
       {
-        "id": "aaaf0ba62d00",
-        "canonical": "影月月晒b站原神数据报告",
-        "title": "影月月晒B站原神数据报告",
+        "id": "ea2418ab54b3",
+        "canonical": "tes回顾与369的两段旅程",
+        "title": "TES回顾与369的两段旅程",
         "channel_count": 1,
         "channels": [
           "bilibili"
@@ -2787,16 +2821,16 @@
             "channel_name": "Bilibili",
             "rank": 2,
             "metric_text": "",
-            "source_url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E6%9C%88%E6%9C%88%E6%99%92B%E7%AB%99%E5%8E%9F%E7%A5%9E%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A"
+            "source_url": "https://search.bilibili.com/all?keyword=TES%E5%9B%9E%E9%A1%BE%E4%B8%8E369%E7%9A%84%E4%B8%A4%E6%AE%B5%E6%97%85%E7%A8%8B"
           }
         ],
-        "rank": 20,
-        "score": 79.2
+        "rank": 22,
+        "score": 84.2
       },
       {
-        "id": "bbe28d218461",
-        "canonical": "noel",
-        "title": "noel",
+        "id": "fe7485e29b19",
+        "canonical": "cdj2627",
+        "title": "#CDJ2627",
         "channel_count": 1,
         "channels": [
           "x"
@@ -2807,16 +2841,16 @@
             "channel_name": "X / Twitter",
             "rank": 3,
             "metric_text": "",
-            "source_url": "https://twitter.com/search?q=noel"
+            "source_url": "https://twitter.com/search?q=%23CDJ2627"
           }
         ],
-        "rank": 21,
-        "score": 78.9
+        "rank": 23,
+        "score": 83.9
       },
       {
-        "id": "918ec94e8fe3",
-        "canonical": "城市更新近48万个项目落地",
-        "title": "城市更新近4.8万个项目落地",
+        "id": "5d9328c113d4",
+        "canonical": "2026这些突破振奋人心",
+        "title": "2026这些突破振奋人心",
         "channel_count": 1,
         "channels": [
           "baidu"
@@ -2826,32 +2860,32 @@
             "channel_code": "baidu",
             "channel_name": "百度",
             "rank": 4,
-            "metric_text": "7,616,993 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0"
+            "metric_text": "7,619,412 热度",
+            "source_url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83"
           }
         ],
-        "rank": 22,
-        "score": 77.6
+        "rank": 24,
+        "score": 82.5
       },
       {
-        "id": "97effb774bca",
-        "canonical": "15cm肺结节2年后确诊肺癌",
-        "title": "1.5cm肺结节2年后确诊肺癌",
+        "id": "c1472c08d274",
+        "canonical": "top christmas songs of all time playlist best christmas music 2026",
+        "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
         "channel_count": 1,
         "channels": [
-          "weibo"
+          "youtube"
         ],
         "signals": [
           {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 4,
-            "metric_text": "780,987 热度",
-            "source_url": "https://s.weibo.com/weibo?q=1.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C"
+            "channel_code": "youtube",
+            "channel_name": "YouTube",
+            "rank": 5,
+            "metric_text": "1,784,682 views",
+            "source_url": "https://www.youtube.com/watch?v=sYpGJoqr3T8"
           }
         ],
-        "rank": 23,
-        "score": 76.3
+        "rank": 25,
+        "score": 81.7
       },
       {
         "id": "fa56c1ac93be",
@@ -2870,13 +2904,13 @@
             "source_url": "https://www.reddit.com/r/news/comments/1xy9enm/pentagon_fails_ninth_straight_audit/"
           }
         ],
-        "rank": 24,
-        "score": 75.0
+        "rank": 26,
+        "score": 79.7
       },
       {
-        "id": "8338a9a55680",
-        "canonical": "欣小萌学到真的狗熊哆嗦毛了",
-        "title": "欣小萌学到真的狗熊哆嗦毛了",
+        "id": "5c46227ccf11",
+        "canonical": "是谁还没生成b站年度报告",
+        "title": "是谁还没生成B站年度报告",
         "channel_count": 1,
         "channels": [
           "bilibili"
@@ -2887,16 +2921,16 @@
             "channel_name": "Bilibili",
             "rank": 3,
             "metric_text": "",
-            "source_url": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E5%AD%A6%E5%88%B0%E7%9C%9F%E7%9A%84%E7%8B%97%E7%86%8A%E5%93%86%E5%97%A6%E6%AF%9B%E4%BA%86"
+            "source_url": "https://search.bilibili.com/all?keyword=%E6%98%AF%E8%B0%81%E8%BF%98%E6%B2%A1%E7%94%9F%E6%88%90B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A"
           }
         ],
-        "rank": 25,
-        "score": 75.0
+        "rank": 27,
+        "score": 79.7
       },
       {
-        "id": "fef512217209",
-        "canonical": "atalbiharivajpayee",
-        "title": "#AtalBihariVajpayee",
+        "id": "317926c9c29b",
+        "canonical": "seahawks",
+        "title": "Seahawks",
         "channel_count": 1,
         "channels": [
           "x"
@@ -2907,11 +2941,31 @@
             "channel_name": "X / Twitter",
             "rank": 4,
             "metric_text": "",
-            "source_url": "https://twitter.com/search?q=%23AtalBihariVajpayee"
+            "source_url": "https://twitter.com/search?q=Seahawks"
           }
         ],
-        "rank": 26,
-        "score": 74.4
+        "rank": 28,
+        "score": 79.1
+      },
+      {
+        "id": "527ccce65190",
+        "canonical": "演员周连生去世",
+        "title": "演员周连生去世",
+        "channel_count": 1,
+        "channels": [
+          "baidu"
+        ],
+        "signals": [
+          {
+            "channel_code": "baidu",
+            "channel_name": "百度",
+            "rank": 5,
+            "metric_text": "7,523,951 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96"
+          }
+        ],
+        "rank": 29,
+        "score": 78.9
       },
       {
         "id": "a1b5a199ff54",
@@ -2925,38 +2979,54 @@
           {
             "channel_code": "youtube",
             "channel_name": "YouTube",
-            "rank": 5,
-            "metric_text": "1,393,841 views",
+            "rank": 6,
+            "metric_text": "2,738,281 views",
             "source_url": "https://www.youtube.com/watch?v=Qv9jUuDRHMA"
           }
         ],
-        "rank": 27,
-        "score": 74.4
-      },
+        "rank": 30,
+        "score": 78.8
+      }
+    ],
+    "breakout": [
       {
-        "id": "82fea5500f63",
-        "canonical": "马斯克日本正在走向衰亡",
-        "title": "马斯克：日本正在走向衰亡",
-        "channel_count": 1,
+        "id": "2f8af4546720",
+        "canonical": "tes官宣369离队",
+        "title": "TES官宣369离队",
+        "channel_count": 2,
         "channels": [
-          "baidu"
+          "bilibili",
+          "weibo"
         ],
         "signals": [
           {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 5,
-            "metric_text": "7,519,836 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1"
+            "channel_code": "weibo",
+            "channel_name": "微博",
+            "rank": 4,
+            "metric_text": "564,043 热度",
+            "source_url": "https://s.weibo.com/weibo?q=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
+          },
+          {
+            "channel_code": "bilibili",
+            "channel_name": "Bilibili",
+            "rank": 4,
+            "metric_text": "",
+            "source_url": "https://search.bilibili.com/all?keyword=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
           }
         ],
-        "rank": 28,
-        "score": 74.2
+        "rank": 1,
+        "score": 94.5,
+        "breakout_score": 66.6,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 1
       },
       {
-        "id": "a1d857796717",
-        "canonical": "கொடைக்கானல்",
-        "title": "கொடைக்கானல்",
+        "id": "9f2608a7febb",
+        "canonical": "warriors vs nuggets",
+        "title": "warriors vs nuggets",
         "channel_count": 1,
         "channels": [
           "google"
@@ -2965,98 +3035,14 @@
           {
             "channel_code": "google",
             "channel_name": "Google",
-            "rank": 3,
-            "metric_text": "200+",
-            "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%B2%E0%AF%8D"
-          }
-        ],
-        "rank": 29,
-        "score": 72.2
-      },
-      {
-        "id": "1e637b0dc195",
-        "canonical": "马天宇给张萌写信选择不继续",
-        "title": "马天宇给张萌写信选择不继续",
-        "channel_count": 1,
-        "channels": [
-          "baidu"
-        ],
-        "signals": [
-          {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 6,
-            "metric_text": "7,424,475 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%BB%99%E5%BC%A0%E8%90%8C%E5%86%99%E4%BF%A1%E9%80%89%E6%8B%A9%E4%B8%8D%E7%BB%A7%E7%BB%AD"
-          }
-        ],
-        "rank": 30,
-        "score": 70.9
-      }
-    ],
-    "breakout": [
-      {
-        "id": "46e505c98343",
-        "canonical": "christmas",
-        "title": "Christmas",
-        "channel_count": 2,
-        "channels": [
-          "x",
-          "youtube"
-        ],
-        "signals": [
-          {
-            "channel_code": "x",
-            "channel_name": "X / Twitter",
             "rank": 1,
-            "metric_text": "",
-            "source_url": "https://twitter.com/search?q=Christmas"
-          },
-          {
-            "channel_code": "youtube",
-            "channel_name": "YouTube",
-            "rank": 9,
-            "metric_text": "4,192,278 views",
-            "source_url": "https://www.youtube.com/watch?v=NJI21Rwx64Y"
+            "metric_text": "2000+",
+            "source_url": "https://trends.google.com/trends/explore?geo=ID&q=warriors+vs+nuggets"
           }
         ],
-        "rank": 1,
+        "rank": 3,
         "score": 100.0,
-        "breakout_score": 70.0,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 1
-      },
-      {
-        "id": "d925b5d78bb6",
-        "canonical": "医院通报15岁少年做ct摔落后身亡",
-        "title": "医院通报15岁少年做CT摔落后身亡",
-        "channel_count": 2,
-        "channels": [
-          "baidu",
-          "weibo"
-        ],
-        "signals": [
-          {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 2,
-            "metric_text": "7,808,565 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1"
-          },
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 5,
-            "metric_text": "686,152 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1"
-          }
-        ],
-        "rank": 2,
-        "score": 96.6,
-        "breakout_score": 67.9,
+        "breakout_score": 62.0,
         "movement": "NEW",
         "rise": null,
         "score_delta": null,
@@ -3064,43 +3050,9 @@
         "breakout_rank": 2
       },
       {
-        "id": "41e880438085",
-        "canonical": "京东2026年终奖公告",
-        "title": "京东2026年终奖公告",
-        "channel_count": 2,
-        "channels": [
-          "baidu",
-          "weibo"
-        ],
-        "signals": [
-          {
-            "channel_code": "baidu",
-            "channel_name": "百度",
-            "rank": 3,
-            "metric_text": "7,713,568 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
-          },
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 9,
-            "metric_text": "550,676 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
-          }
-        ],
-        "rank": 3,
-        "score": 93.2,
-        "breakout_score": 65.8,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 3
-      },
-      {
-        "id": "58585de5bb1b",
-        "canonical": "a brawlidays to remember brawl stars animation",
-        "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
+        "id": "14568418ee93",
+        "canonical": "mela official teaser mammootty nithish sahadev mammootty kampany",
+        "title": "Mela Official Teaser | Mammootty | Nithish Sahadev | Mammootty Kampany",
         "channel_count": 1,
         "channels": [
           "youtube"
@@ -3110,8 +3062,34 @@
             "channel_code": "youtube",
             "channel_name": "YouTube",
             "rank": 1,
-            "metric_text": "8,779,384 views",
-            "source_url": "https://www.youtube.com/watch?v=OrifKP5qt3c"
+            "metric_text": "2,205,815 views",
+            "source_url": "https://www.youtube.com/watch?v=SofajTYAML8"
+          }
+        ],
+        "rank": 4,
+        "score": 96.3,
+        "breakout_score": 59.7,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 3
+      },
+      {
+        "id": "1094ab7fedc9",
+        "canonical": "christmaseve",
+        "title": "#christmaseve",
+        "channel_count": 1,
+        "channels": [
+          "tiktok"
+        ],
+        "signals": [
+          {
+            "channel_code": "tiktok",
+            "channel_name": "TikTok",
+            "rank": 1,
+            "metric_text": "129.6K posts · 181.3M views",
+            "source_url": "https://www.tiktok.com/tag/christmaseve"
           }
         ],
         "rank": 5,
@@ -3124,25 +3102,25 @@
         "breakout_rank": 4
       },
       {
-        "id": "34b334060d74",
-        "canonical": "大食物观 让中国餐桌更丰盛",
-        "title": "大食物观 让中国餐桌更丰盛",
+        "id": "a04054b5f586",
+        "canonical": "年末は正月はそうだ引き放題",
+        "title": "#年末は正月はそうだ引き放題",
         "channel_count": 1,
         "channels": [
-          "baidu"
+          "x"
         ],
         "signals": [
           {
-            "channel_code": "baidu",
-            "channel_name": "百度",
+            "channel_code": "x",
+            "channel_name": "X / Twitter",
             "rank": 1,
-            "metric_text": "7,904,459 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B"
+            "metric_text": "",
+            "source_url": "https://twitter.com/search?q=%23%E5%B9%B4%E6%9C%AB%E3%81%AF%E6%AD%A3%E6%9C%88%E3%81%AF%E3%81%9D%E3%81%86%E3%81%A0%E5%BC%95%E3%81%8D%E6%94%BE%E9%A1%8C"
           }
         ],
-        "rank": 8,
-        "score": 87.8,
-        "breakout_score": 54.4,
+        "rank": 6,
+        "score": 93.3,
+        "breakout_score": 57.8,
         "movement": "NEW",
         "rise": null,
         "score_delta": null,
@@ -3150,9 +3128,9 @@
         "breakout_rank": 5
       },
       {
-        "id": "bc112cb15b75",
-        "canonical": "海底捞工作人员回应午餐肉像假的",
-        "title": "海底捞工作人员回应午餐肉像假的",
+        "id": "3533a8b16eb3",
+        "canonical": "中国人均每年吃巧克力不到100克",
+        "title": "中国人均每年吃巧克力不到100克",
         "channel_count": 1,
         "channels": [
           "weibo"
@@ -3162,13 +3140,13 @@
             "channel_code": "weibo",
             "channel_name": "微博",
             "rank": 1,
-            "metric_text": "2,142,392 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84"
+            "metric_text": "1,111,467 热度",
+            "source_url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B"
           }
         ],
-        "rank": 9,
-        "score": 87.8,
-        "breakout_score": 54.4,
+        "rank": 7,
+        "score": 93.3,
+        "breakout_score": 57.8,
         "movement": "NEW",
         "rise": null,
         "score_delta": null,
@@ -3176,217 +3154,9 @@
         "breakout_rank": 6
       },
       {
-        "id": "22a3b947079a",
-        "canonical": "海底捞称午餐肉事件会与当事人沟通",
-        "title": "海底捞称午餐肉事件会与当事人沟通",
-        "channel_count": 1,
-        "channels": [
-          "weibo"
-        ],
-        "signals": [
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 2,
-            "metric_text": "1,290,007 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E4%BA%8B%E4%BB%B6%E4%BC%9A%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%B2%9F%E9%80%9A"
-          }
-        ],
-        "rank": 10,
-        "score": 83.7,
-        "breakout_score": 51.9,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 7
-      },
-      {
-        "id": "d3c8d29987ca",
-        "canonical": "晓艳魔咒学开课",
-        "title": "晓艳魔咒学开课",
-        "channel_count": 1,
-        "channels": [
-          "bilibili"
-        ],
-        "signals": [
-          {
-            "channel_code": "bilibili",
-            "channel_name": "Bilibili",
-            "rank": 1,
-            "metric_text": "",
-            "source_url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE"
-          }
-        ],
-        "rank": 12,
-        "score": 83.4,
-        "breakout_score": 51.7,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 8
-      },
-      {
-        "id": "2f3e046f37c9",
-        "canonical": "texans",
-        "title": "Texans",
-        "channel_count": 1,
-        "channels": [
-          "x"
-        ],
-        "signals": [
-          {
-            "channel_code": "x",
-            "channel_name": "X / Twitter",
-            "rank": 2,
-            "metric_text": "",
-            "source_url": "https://twitter.com/search?q=Texans"
-          }
-        ],
-        "rank": 13,
-        "score": 83.3,
-        "breakout_score": 51.6,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 9
-      },
-      {
-        "id": "d44bdaf0ed77",
-        "canonical": "nike",
-        "title": "nike",
-        "channel_count": 1,
-        "channels": [
-          "google"
-        ],
-        "signals": [
-          {
-            "channel_code": "google",
-            "channel_name": "Google",
-            "rank": 1,
-            "metric_text": "200+",
-            "source_url": "https://trends.google.com/trends/explore?geo=GB&q=nike"
-          }
-        ],
-        "rank": 15,
-        "score": 82.1,
-        "breakout_score": 50.9,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 10
-      },
-      {
-        "id": "5b380e8fbf18",
-        "canonical": "florence pugh",
-        "title": "florence pugh",
-        "channel_count": 1,
-        "channels": [
-          "google"
-        ],
-        "signals": [
-          {
-            "channel_code": "google",
-            "channel_name": "Google",
-            "rank": 2,
-            "metric_text": "2000+",
-            "source_url": "https://trends.google.com/trends/explore?geo=US&q=florence+pugh"
-          }
-        ],
-        "rank": 17,
-        "score": 80.8,
-        "breakout_score": 50.1,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 11
-      },
-      {
-        "id": "c8900d1b3678",
-        "canonical": "城市更新让老百姓住得更舒心",
-        "title": "城市更新让老百姓住得更舒心",
-        "channel_count": 1,
-        "channels": [
-          "weibo"
-        ],
-        "signals": [
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 3,
-            "metric_text": "844,578 热度",
-            "source_url": "https://s.weibo.com/weibo?q=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83"
-          }
-        ],
-        "rank": 18,
-        "score": 79.8,
-        "breakout_score": 49.5,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 12
-      },
-      {
-        "id": "aaaf0ba62d00",
-        "canonical": "影月月晒b站原神数据报告",
-        "title": "影月月晒B站原神数据报告",
-        "channel_count": 1,
-        "channels": [
-          "bilibili"
-        ],
-        "signals": [
-          {
-            "channel_code": "bilibili",
-            "channel_name": "Bilibili",
-            "rank": 2,
-            "metric_text": "",
-            "source_url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E6%9C%88%E6%9C%88%E6%99%92B%E7%AB%99%E5%8E%9F%E7%A5%9E%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A"
-          }
-        ],
-        "rank": 20,
-        "score": 79.2,
-        "breakout_score": 49.1,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 13
-      },
-      {
-        "id": "bbe28d218461",
-        "canonical": "noel",
-        "title": "noel",
-        "channel_count": 1,
-        "channels": [
-          "x"
-        ],
-        "signals": [
-          {
-            "channel_code": "x",
-            "channel_name": "X / Twitter",
-            "rank": 3,
-            "metric_text": "",
-            "source_url": "https://twitter.com/search?q=noel"
-          }
-        ],
-        "rank": 21,
-        "score": 78.9,
-        "breakout_score": 48.9,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 14
-      },
-      {
-        "id": "918ec94e8fe3",
-        "canonical": "城市更新近48万个项目落地",
-        "title": "城市更新近4.8万个项目落地",
+        "id": "ac8ee4b26932",
+        "canonical": "老百姓的事就是大事",
+        "title": "老百姓的事就是大事",
         "channel_count": 1,
         "channels": [
           "baidu"
@@ -3395,102 +3165,24 @@
           {
             "channel_code": "baidu",
             "channel_name": "百度",
-            "rank": 4,
-            "metric_text": "7,616,993 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0"
+            "rank": 1,
+            "metric_text": "7,904,858 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B"
           }
         ],
-        "rank": 22,
-        "score": 77.6,
-        "breakout_score": 48.1,
+        "rank": 8,
+        "score": 93.3,
+        "breakout_score": 57.8,
         "movement": "NEW",
         "rise": null,
         "score_delta": null,
         "coverage_delta": null,
-        "breakout_rank": 15
+        "breakout_rank": 7
       },
       {
-        "id": "97effb774bca",
-        "canonical": "15cm肺结节2年后确诊肺癌",
-        "title": "1.5cm肺结节2年后确诊肺癌",
-        "channel_count": 1,
-        "channels": [
-          "weibo"
-        ],
-        "signals": [
-          {
-            "channel_code": "weibo",
-            "channel_name": "微博",
-            "rank": 4,
-            "metric_text": "780,987 热度",
-            "source_url": "https://s.weibo.com/weibo?q=1.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C"
-          }
-        ],
-        "rank": 23,
-        "score": 76.3,
-        "breakout_score": 47.3,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 16
-      },
-      {
-        "id": "8338a9a55680",
-        "canonical": "欣小萌学到真的狗熊哆嗦毛了",
-        "title": "欣小萌学到真的狗熊哆嗦毛了",
-        "channel_count": 1,
-        "channels": [
-          "bilibili"
-        ],
-        "signals": [
-          {
-            "channel_code": "bilibili",
-            "channel_name": "Bilibili",
-            "rank": 3,
-            "metric_text": "",
-            "source_url": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E5%AD%A6%E5%88%B0%E7%9C%9F%E7%9A%84%E7%8B%97%E7%86%8A%E5%93%86%E5%97%A6%E6%AF%9B%E4%BA%86"
-          }
-        ],
-        "rank": 25,
-        "score": 75.0,
-        "breakout_score": 46.5,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 17
-      },
-      {
-        "id": "fef512217209",
-        "canonical": "atalbiharivajpayee",
-        "title": "#AtalBihariVajpayee",
-        "channel_count": 1,
-        "channels": [
-          "x"
-        ],
-        "signals": [
-          {
-            "channel_code": "x",
-            "channel_name": "X / Twitter",
-            "rank": 4,
-            "metric_text": "",
-            "source_url": "https://twitter.com/search?q=%23AtalBihariVajpayee"
-          }
-        ],
-        "rank": 26,
-        "score": 74.4,
-        "breakout_score": 46.1,
-        "movement": "NEW",
-        "rise": null,
-        "score_delta": null,
-        "coverage_delta": null,
-        "breakout_rank": 18
-      },
-      {
-        "id": "a1b5a199ff54",
-        "canonical": "asareeri official trailer fahadh faasil c premkumargovind vasantha dr ishari k ganesh vels",
-        "title": "Asareeri - Official Trailer | Fahadh Faasil |C. Premkumar|Govind Vasantha | Dr Ishari K Ganesh |VELS",
+        "id": "8720d86dfe1a",
+        "canonical": "oswald official trailer streaming on disney+ february 17",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
         "channel_count": 1,
         "channels": [
           "youtube"
@@ -3499,24 +3191,24 @@
           {
             "channel_code": "youtube",
             "channel_name": "YouTube",
-            "rank": 5,
-            "metric_text": "1,393,841 views",
-            "source_url": "https://www.youtube.com/watch?v=Qv9jUuDRHMA"
+            "rank": 2,
+            "metric_text": "2,050,277 views",
+            "source_url": "https://www.youtube.com/watch?v=RUEoBAXjhls"
           }
         ],
-        "rank": 27,
-        "score": 74.4,
-        "breakout_score": 46.1,
+        "rank": 9,
+        "score": 92.7,
+        "breakout_score": 57.5,
         "movement": "NEW",
         "rise": null,
         "score_delta": null,
         "coverage_delta": null,
-        "breakout_rank": 19
+        "breakout_rank": 8
       },
       {
-        "id": "82fea5500f63",
-        "canonical": "马斯克日本正在走向衰亡",
-        "title": "马斯克：日本正在走向衰亡",
+        "id": "044c92eead02",
+        "canonical": "中纪委直接指导县级打掉一批小官大贪",
+        "title": "中纪委直接指导县级打掉一批小官大贪",
         "channel_count": 1,
         "channels": [
           "baidu"
@@ -3525,14 +3217,300 @@
           {
             "channel_code": "baidu",
             "channel_name": "百度",
-            "rank": 5,
-            "metric_text": "7,519,836 热度",
-            "source_url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1"
+            "rank": 2,
+            "metric_text": "7,808,778 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA"
           }
         ],
-        "rank": 28,
-        "score": 74.2,
-        "breakout_score": 46.0,
+        "rank": 10,
+        "score": 89.7,
+        "breakout_score": 55.6,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 9
+      },
+      {
+        "id": "5295fd5b5bdf",
+        "canonical": "pel",
+        "title": "PEL",
+        "channel_count": 1,
+        "channels": [
+          "weibo"
+        ],
+        "signals": [
+          {
+            "channel_code": "weibo",
+            "channel_name": "微博",
+            "rank": 2,
+            "metric_text": "784,686 热度",
+            "source_url": "https://s.weibo.com/weibo?q=PEL"
+          }
+        ],
+        "rank": 11,
+        "score": 89.2,
+        "breakout_score": 55.3,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 10
+      },
+      {
+        "id": "a0e3d839b326",
+        "canonical": "stephen curry",
+        "title": "stephen curry",
+        "channel_count": 1,
+        "channels": [
+          "google"
+        ],
+        "signals": [
+          {
+            "channel_code": "google",
+            "channel_name": "Google",
+            "rank": 2,
+            "metric_text": "500+",
+            "source_url": "https://trends.google.com/trends/explore?geo=MX&q=stephen+curry"
+          }
+        ],
+        "rank": 12,
+        "score": 89.1,
+        "breakout_score": 55.2,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 11
+      },
+      {
+        "id": "148ed733561d",
+        "canonical": "凡人边界之战全面爆发",
+        "title": "凡人边界之战全面爆发",
+        "channel_count": 1,
+        "channels": [
+          "bilibili"
+        ],
+        "signals": [
+          {
+            "channel_code": "bilibili",
+            "channel_name": "Bilibili",
+            "rank": 1,
+            "metric_text": "",
+            "source_url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E8%BE%B9%E7%95%8C%E4%B9%8B%E6%88%98%E5%85%A8%E9%9D%A2%E7%88%86%E5%8F%91"
+          }
+        ],
+        "rank": 14,
+        "score": 88.6,
+        "breakout_score": 54.9,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 12
+      },
+      {
+        "id": "7069df1bcbc7",
+        "canonical": "学マス",
+        "title": "#学マス",
+        "channel_count": 1,
+        "channels": [
+          "x"
+        ],
+        "signals": [
+          {
+            "channel_code": "x",
+            "channel_name": "X / Twitter",
+            "rank": 2,
+            "metric_text": "",
+            "source_url": "https://twitter.com/search?q=%23%E5%AD%A6%E3%83%9E%E3%82%B9"
+          }
+        ],
+        "rank": 15,
+        "score": 88.6,
+        "breakout_score": 54.9,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 13
+      },
+      {
+        "id": "1a55fa62c0cb",
+        "canonical": "harry potter and the philosophers stone weeks ahead trailer hbo max",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "channel_count": 1,
+        "channels": [
+          "youtube"
+        ],
+        "signals": [
+          {
+            "channel_code": "youtube",
+            "channel_name": "YouTube",
+            "rank": 3,
+            "metric_text": "1,333,200 views",
+            "source_url": "https://www.youtube.com/watch?v=DgVW9W2AfUk"
+          }
+        ],
+        "rank": 16,
+        "score": 88.4,
+        "breakout_score": 54.8,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 14
+      },
+      {
+        "id": "8383d24dfbf9",
+        "canonical": "किंग मूवी कलेक्शन",
+        "title": "किंग मूवी कलेक्शन",
+        "channel_count": 1,
+        "channels": [
+          "google"
+        ],
+        "signals": [
+          {
+            "channel_code": "google",
+            "channel_name": "Google",
+            "rank": 3,
+            "metric_text": "2000+",
+            "source_url": "https://trends.google.com/trends/explore?geo=IN&q=%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97+%E0%A4%AE%E0%A5%82%E0%A4%B5%E0%A5%80+%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A4%A8"
+          }
+        ],
+        "rank": 17,
+        "score": 86.2,
+        "breakout_score": 53.4,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 15
+      },
+      {
+        "id": "1601f8b6b8e4",
+        "canonical": "被仅退款商家平台问题最大",
+        "title": "被仅退款商家：平台问题最大",
+        "channel_count": 1,
+        "channels": [
+          "baidu"
+        ],
+        "signals": [
+          {
+            "channel_code": "baidu",
+            "channel_name": "百度",
+            "rank": 3,
+            "metric_text": "7,714,695 热度",
+            "source_url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7"
+          }
+        ],
+        "rank": 18,
+        "score": 86.1,
+        "breakout_score": 53.4,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 16
+      },
+      {
+        "id": "c55464b01225",
+        "canonical": "30项硬举措护航民营经济",
+        "title": "30项硬举措护航民营经济",
+        "channel_count": 1,
+        "channels": [
+          "weibo"
+        ],
+        "signals": [
+          {
+            "channel_code": "weibo",
+            "channel_name": "微博",
+            "rank": 3,
+            "metric_text": "612,791 热度",
+            "source_url": "https://s.weibo.com/weibo?q=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E"
+          }
+        ],
+        "rank": 19,
+        "score": 85.2,
+        "breakout_score": 52.8,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 17
+      },
+      {
+        "id": "8e0cf2dc7543",
+        "canonical": "krillion but every plankton punishment",
+        "title": "Krillion But Every Plankton = Punishment",
+        "channel_count": 1,
+        "channels": [
+          "youtube"
+        ],
+        "signals": [
+          {
+            "channel_code": "youtube",
+            "channel_name": "YouTube",
+            "rank": 4,
+            "metric_text": "1,349,630 views",
+            "source_url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM"
+          }
+        ],
+        "rank": 20,
+        "score": 84.9,
+        "breakout_score": 52.6,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 18
+      },
+      {
+        "id": "ea2418ab54b3",
+        "canonical": "tes回顾与369的两段旅程",
+        "title": "TES回顾与369的两段旅程",
+        "channel_count": 1,
+        "channels": [
+          "bilibili"
+        ],
+        "signals": [
+          {
+            "channel_code": "bilibili",
+            "channel_name": "Bilibili",
+            "rank": 2,
+            "metric_text": "",
+            "source_url": "https://search.bilibili.com/all?keyword=TES%E5%9B%9E%E9%A1%BE%E4%B8%8E369%E7%9A%84%E4%B8%A4%E6%AE%B5%E6%97%85%E7%A8%8B"
+          }
+        ],
+        "rank": 22,
+        "score": 84.2,
+        "breakout_score": 52.2,
+        "movement": "NEW",
+        "rise": null,
+        "score_delta": null,
+        "coverage_delta": null,
+        "breakout_rank": 19
+      },
+      {
+        "id": "fe7485e29b19",
+        "canonical": "cdj2627",
+        "title": "#CDJ2627",
+        "channel_count": 1,
+        "channels": [
+          "x"
+        ],
+        "signals": [
+          {
+            "channel_code": "x",
+            "channel_name": "X / Twitter",
+            "rank": 3,
+            "metric_text": "",
+            "source_url": "https://twitter.com/search?q=%23CDJ2627"
+          }
+        ],
+        "rank": 23,
+        "score": 83.9,
+        "breakout_score": 52.0,
         "movement": "NEW",
         "rise": null,
         "score_delta": null,
